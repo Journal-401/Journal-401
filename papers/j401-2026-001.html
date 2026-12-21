@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NP = P if and only if P = 0 or N = 1 — Journal 401</title>
+  <link rel="stylesheet" href="../assets/style.css">
+  <script>
+    window.MathJax = { tex: { inlineMath: [['$','$'], ['\\(','\\)']] } };
+  </script>
+  <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+</head>
+<body>
+
+<div class="topbar"><div class="wrap">
+  <a href="../index.html">← Journal 401</a>
+  <span>Vol. 1, Issue 1 · December 2026</span>
+</div></div>
+
+<article class="article">
+  <div class="crumb"><a href="../index.html">Journal 401</a> › Volume 1 › Issue 1 › J401.2026.001</div>
+
+  <div class="type">Research Article</div>
+  <h1>NP = P if and only if P = 0 or N = 1</h1>
+  <div class="authors">Prof. Ida Entity, Dr. Zero D. Visor, Dr. Al Gebra, Dr. Ree V. Ur-Too</div>
+  <div class="affil">Lab 401</div>
+
+  <div class="dates">
+    <span><strong>Received:</strong> 21 December 2026</span>
+    <span><strong>Accepted:</strong> 21 December 2026</span>
+    <span><strong>Published:</strong> 21 December 2026</span>
+    <span><strong>Handling editor:</strong> I. Entity (no conflict of interest, we checked)</span>
+    <span><strong>DOI:</strong> <a href="#cite">10.401/P(N-1)=0</a> (not really)</span>
+  </div>
+
+  <div class="abstract">
+    <h2>Abstract</h2>
+    <p>The P versus NP problem has been open since 1971. It is one of the seven Millennium Prize
+       Problems. We solve it completely, using only the distributive law. We prove that, in any
+       ring without zero divisors, $NP = P$ if and only if $P = 0$ or $N = 1$. Commutativity is
+       not needed. Without the zero-divisor condition the result fails, as we show for
+       $\mathbb{Z}/6\mathbb{Z}$ and for $2 \times 2$ matrices. For matrices we also find that
+       $NP = P$ does not imply $PN = P$.</p>
+    <p class="keywords"><strong>Keywords:</strong> complexity theory; elementary algebra; zero divisors; Millennium Prize Problems; tea</p>
+  </div>
+
+  <h2>1. Introduction</h2>
+  <p>The question "Is $P = NP$?" asks if every problem whose solution can be checked quickly
+     can also be solved quickly [1, 2]. Experts have worked on it for more than fifty years
+     without an answer. We think the reason is simple: nobody has tried to factor it.</p>
+  <p>We treat $N$ and $P$ as elements of a ring $R$ with identity $1$, as the notation clearly
+     suggests. The problem then becomes an exercise for a first course in algebra. We solve it
+     in Section 2 and show in Section 3 that the hypothesis is needed.</p>
+
+  <h2>2. Main Result</h2>
+
+  <div class="env">
+    <span class="label">Theorem 1.</span>
+    Let $R$ be a ring with identity and no zero divisors, and let $N, P \in R$. Then
+    $$NP = P \iff P = 0 \ \text{ or } \ N = 1.$$
+  </div>
+
+  <div class="env proof">
+    <span class="label">Proof.</span>
+    ($\Leftarrow$) If $P = 0$, then $NP = N \cdot 0 = 0 = P$. If $N = 1$, then $NP = 1 \cdot P = P$.<br>
+    ($\Rightarrow$) Suppose $NP = P$. Then
+    $$NP - P = 0 \quad\Longrightarrow\quad (N - 1)P = 0.$$
+    Since $R$ has no zero divisors, $P = 0$ or $N - 1 = 0$, that is, $N = 1$.
+    <span class="qed">$\blacksquare$</span>
+  </div>
+
+  <div class="env">
+    <span class="label">Remark 2 (commutativity).</span>
+    The proof never swaps $N$ and $P$, so Theorem 1 holds in non-commutative rings
+    without zero divisors, such as the quaternions $\mathbb{H}$.
+  </div>
+  <p>Reviewer 2 wrote that "the authors assume $N$ and $P$ commute." We do not.</p>
+
+  <p>In complexity language, the case $P = 0$ says: if there are no easy problems, then all hard
+     problems are exactly as easy as the easy ones. We consider this case to be of limited
+     practical use.</p>
+
+  <h2>3. The Hypothesis Is Necessary</h2>
+  <p>A good referee will ask if "no zero divisors" can be removed. It cannot.</p>
+
+  <div class="env">
+    <span class="label">Example 3 (integers mod 6).</span>
+    Let $R = \mathbb{Z}/6\mathbb{Z}$, $P = 2$ and $N = 4$. Then
+    $NP = 8 \equiv 2 = P \pmod 6$, but $P \neq 0$ and $N \neq 1$.
+  </div>
+  <p>So the answer to P vs NP depends on the ring. We conjecture that the correct ring for
+     complexity theory has no zero divisors, because otherwise our theorem is false.</p>
+
+  <div class="env">
+    <span class="label">Example 4 (matrices).</span>
+    Let $R = M_2(\mathbb{R})$, with
+    $$P = \begin{pmatrix} 1 & 0 \\ 0 & 0 \end{pmatrix}, \qquad
+      N = \begin{pmatrix} 1 & 1 \\ 0 & 0 \end{pmatrix}.$$
+    Then $NP = P$, but $P \neq 0$ and $N \neq I$. Moreover,
+    $$PN = \begin{pmatrix} 1 & 1 \\ 0 & 0 \end{pmatrix} \neq P.$$
+  </div>
+  <p>Here the theorem fails because $M_2(\mathbb{R})$ has zero divisors. The example also shows
+     that $NP = P$ and $PN = P$ are different questions. We name the second one the PN problem
+     and leave it for Volume 2.</p>
+
+  <h2>4. Conclusion</h2>
+  <p>In any ring without zero divisors, $NP = P$ if and only if $P = 0$ or $N = 1$. The proof
+     is one line long. We have written to the Clay Mathematics Institute [3] about the prize
+     money and are waiting for a reply. Until it arrives, the prize will be paid in tea.</p>
+
+  <h2>Acknowledgements</h2>
+  <p>The authors thank the tea supplier of Lab 401, and the distributive law, without which
+     this work would not have been possible.</p>
+
+  <h2>References</h2>
+  <ol class="refs">
+    <li>S. A. Cook, "The complexity of theorem-proving procedures," <em>Proceedings of the Third Annual ACM Symposium on Theory of Computing (STOC)</em>, pp. 151–158, 1971.</li>
+    <li>R. M. Karp, "Reducibility among combinatorial problems," in <em>Complexity of Computer Computations</em>, Plenum Press, pp. 85–103, 1972.</li>
+    <li>Clay Mathematics Institute, "P vs NP," Millennium Prize Problems. <a href="https://www.claymath.org/millennium/p-vs-np/">claymath.org</a></li>
+  </ol>
+
+  <h2 id="cite">How to Cite</h2>
+  <p>I. Entity, Z. D. Visor, A. Gebra, and R. V. Ur-Too, "NP = P if and only if P = 0 or N = 1,"
+     <em>Journal 401</em>, vol. 1, no. 1, pp. 1–1, 2026. DOI: 10.401/P(N-1)=0.</p>
+<pre class="bib">@article{entity2026np,
+  title   = {{NP} = {P} if and only if {P} = 0 or {N} = 1},
+  author  = {Entity, Ida and Visor, Zero D. and Gebra, Al and Ur-Too, Ree V.},
+  journal = {Journal 401},
+  publisher = {LAB-401, ``Best in the whole Universe'', Republic of 401},
+  volume  = {1},
+  number  = {1},
+  pages   = {1--1},
+  year    = {2026},
+  doi     = {10.401/P(N-1)=0},
+  note    = {J401.2026.001}
+}</pre>
+
+  <p class="footnote">This is a humorous article. The authors know that P and NP are complexity
+     classes, not elements of a ring. The real P vs NP problem is still open. The algebra in this
+     article, however, is completely correct.</p>
+</article>
+
+<footer>
+  © 2026 Journal 401 · Published by LAB-401, “Best in the whole Universe”, Republic of 401 · Released under CC BY 4.0
+</footer>
+
+</body>
+</html>
