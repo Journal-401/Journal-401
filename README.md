@@ -2,8 +2,7 @@
 
 The in-house journal of Lab 401. Made for fun only.
 
-**Live site:** https://journal-401.github.io/Journal-401/  
-**Repository:** https://github.com/Journal-401/Journal-401
+**Live site:** https://journal-401.github.io/Journal-401/
 
 **Publisher:** LAB-401, "Best in the whole Universe", Republic of 401, Milky Brew Galaxy
 
