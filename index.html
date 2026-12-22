@@ -8,31 +8,46 @@
   <link rel="stylesheet" href="assets/style.css">
   <script src="assets/config.js"></script>
   <script src="assets/fun.js"></script>
+  <style>
+    /* Serious Zone as a full-width band above the main content */
+    .serious-band { padding: 2rem 1.25rem 0; }
+    .serious-band .serious { margin: 0; }
+    .serious-head { display: flex; gap: 1.5rem; justify-content: space-between; align-items: flex-start; flex-wrap: wrap; margin-bottom: 0.8rem; }
+    .serious-sub { margin: 0; color: var(--muted); font-style: italic; }
+    .serious-side { text-align: right; }
+    .serious-side .serious-when { margin: 0 0 0.3rem; }
+    .serious-start { margin: 0 0 0.7rem; font-family: var(--sans); font-size: 0.85rem; font-weight: 600; color: #1f4e79; }
+    .serious details { margin: 0.6rem 0; }
+    .serious summary { cursor: pointer; font-family: var(--sans); font-size: 0.9rem; font-weight: 600; color: #1f4e79; }
+    .serious-close { margin-bottom: 0.2rem; }
+    .serious .btn { background: #1f4e79; border-color: #1f4e79; }
+    @media (max-width: 760px) { .serious-side { text-align: left; } }
+  </style>
 </head>
 <body>
-
+ 
 <div class="topbar"><div class="wrap">
   <span>ISSN: 0401-0401 (not really)</span>
   <span>Open access · Free forever · Peer reviewed over tea and coffee</span>
 </div></div>
-
+ 
 <header class="masthead"><div class="wrap">
   <div class="logo">LAB 401</div>
   <h1><a href="index.html">Journal 401</a></h1>
   <p class="tagline">Rigorous mathematics. Questionable conclusions.</p>
   <div class="meta">Volume 1 · Issue 1 · December 2026</div>
 </div></header>
-
+ 
 <nav class="main"><div class="wrap">
-  <a href="#current">Current Issue</a>
   <a href="#serious">Serious Zone</a>
+  <a href="#current">Current Issue</a>
   <a href="#about">About</a>
   <a href="#board">Editorial Board</a>
   <a href="submit.html">Submit</a>
   <a href="editor.html">Editor's Desk 🔒</a>
   <a href="memes.html">Supplementary Material (Memes)</a>
 </div></nav>
-
+ 
 <div class="ticker"><div class="ticker-wrap"><span class="label">BREAKING</span><div class="scroll"><div class="track">
   <span>🔴 Lab 401 solves P vs NP using one line of algebra</span>
   <span>📞 Clay Mathematics Institute still not answering our calls</span>
@@ -43,13 +58,55 @@
   <span>🧐 Reviewer 2 asks for "more experiments" on a pure maths paper</span>
   <span>🎓 PhD student finally finds missing <code>}</code> after 3 hours</span>
 </div></div></div></div>
-
+ 
+<div class="wrap serious-band">
+  <section class="serious" id="serious">
+    <div class="serious-tape">🎓 Serious Zone · No jokes inside this box</div>
+    <div class="serious-body">
+      <div class="serious-head">
+        <div>
+          <h2>The Talk Lounge of 401</h2>
+          <p class="serious-sub">A weekly talk series on Theoretical Computer Science, by the students of Lab 401</p>
+        </div>
+        <div class="serious-side">
+          <p class="serious-when">Every Wednesday · 3:00 PM – 4:00 PM</p>
+          <p class="serious-start">Starts 6 January 2027</p>
+          <a class="btn" href="https://saan1998.github.io/Loungeof401/">Visit the Talk Lounge website →</a>
+        </div>
+      </div>
+      <p>We, the students of Lab 401, are pleased to announce a weekly talk series,
+         <strong>The Talk Lounge of 401</strong>. It is an informal and engaging platform for
+         discussing recent developments and interesting ideas in Theoretical Computer Science (TCS).
+         Every Wednesday, one participant gives a talk or a short presentation on a topic of their
+         choice, from cryptography, algorithms, quantum computing, computational complexity,
+         or a related field.</p>
+      <details>
+        <summary>What should a talk cover? Read more</summary>
+        <p>The aim is a broad understanding of different research topics, not extensive technical
+           detail. Ideally, each presentation covers:</p>
+        <ol>
+          <li><strong>Motivation:</strong> What is the problem, and why is it interesting or important?</li>
+          <li><strong>Background and previous work:</strong> What were the major existing results and approaches?</li>
+          <li><strong>Recent developments:</strong> What are the latest results or advances in this area?</li>
+          <li><strong>Technical overview:</strong> A brief introduction to the main ideas and techniques,
+              without going too deep into technical details.</li>
+        </ol>
+        <p>The emphasis is on the motivation, the key ideas and the overall research landscape
+           of the chosen topic.</p>
+        <p class="serious-note">To keep a record of the talks, we will later create a Google Group, where
+           details and materials for each week's talk will be uploaded and archived.</p>
+      </details>
+      <p class="serious-close"><strong>We look forward to your enthusiastic participation in The Talk Lounge of 401!</strong></p>
+    </div>
+  </section>
+</div>
+ 
 <main class="wrap grid">
-
+ 
   <section>
     <h2 class="section" id="current">Current Issue</h2>
     <div class="issue-head">Volume 1, Issue 1 (December 2401) · Inaugural Issue</div>
-
+ 
     <article class="article-card">
       <div class="type">Research Article · Complexity Theory</div>
       <h3><a href="papers/j401-2026-001.html">NP = P if and only if P = 0 or N = 1</a></h3>
@@ -64,7 +121,7 @@
         <span style="color:var(--muted)">DOI: 10.401/P(N-1)=0</span>
       </div>
     </article>
-
+ 
     <article class="article-card">
       <div class="type">Research Article · Number Theory</div>
       <h3><a href="papers/j401-2026-002.html">All Non-negative Integers Are Palindromes</a></h3>
@@ -79,52 +136,23 @@
         <span style="color:var(--muted)">DOI: 10.401/12321</span>
       </div>
     </article>
-
+ 
     <p style="font-size:0.95rem">😂 Don't miss the <a href="memes.html"><strong>Supplementary Material</strong></a>: Reviewer Bingo, Galaxy Brain, Error 401 and more.</p>
     <p class="coming-soon">More articles are under review. The referees are still drinking their tea and coffee.</p>
-
+ 
     <figure class="wisdom">
       <div class="wisdom-label">Motto of the Journal</div>
       <blockquote lang="bn">Basically, গাড়ির সামনের চাকা যেদিকে যাবে, পেছনের চাকা besically সেদিকেই যাবে।</blockquote>
       <figcaption>Basically, wherever the front wheel of the car goes, the back wheel besically goes the same way.<br>— Overheard in Lab 401</figcaption>
     </figure>
-
-    <section class="serious" id="serious">
-      <div class="serious-tape">🎓 Serious Zone · No jokes inside this box</div>
-      <div class="serious-body">
-        <h2>The Talk Lounge of 401</h2>
-        <p class="serious-when">Every Monday · 3:00 PM – 4:00 PM</p> (From January 4, 2027)
-        <p>Website: <a href="https://saan1998.github.io/Loungeof401/">https://saan1998.github.io/Loungeof401//</a></p>
-        <p>We, the students of Lab 401, are pleased to announce a weekly talk series,
-           <strong>The Talk Lounge of 401</strong>. It is an informal and engaging platform for
-           discussing recent developments and interesting ideas in Theoretical Computer Science (TCS).</p>
-        <p>Every Monday, one participant gives a talk or a short presentation. Choose any topic
-           you like, from cryptography, algorithms, quantum computing, computational complexity,
-           or a related field.</p>
-        <p>The aim is a broad understanding of different research topics, not extensive technical
-           detail. Ideally, each presentation covers:</p>
-        <ol>
-          <li><strong>Motivation:</strong> What is the problem, and why is it interesting or important?</li>
-          <li><strong>Background and previous work:</strong> What were the major existing results and approaches?</li>
-          <li><strong>Recent developments:</strong> What are the latest results or advances in this area?</li>
-          <li><strong>Technical overview:</strong> A brief introduction to the main ideas and techniques,
-              without going too deep into technical details.</li>
-        </ol>
-        <p>The emphasis is on the motivation, the key ideas and the overall research landscape
-           of the chosen topic.</p>
-        <p class="serious-note">To keep a record of the talks, we will later create a Google Group, where
-           details and materials for each week's talk will be uploaded and archived.</p>
-        <p><strong>We look forward to your enthusiastic participation in The Talk Lounge of 401!</strong></p>
-      </div>
-    </section>
-
+ 
     <h2 class="section" id="about" style="margin-top:2.4rem">About the Journal</h2>
     <p><em>Journal 401</em> is the in-house journal of Lab 401. We run it for fun only. We publish
        short papers that are correct, funny, or (on rare occasions) both. Every proof must be valid.
        Every conclusion must be harmless.</p>
     <p><strong>Scope:</strong> Any theorem that can be served with tea or coffee.</p>
   </section>
-
+ 
   <aside>
     <div class="box" id="board">
       <h2 class="section">Editorial Board</h2>
@@ -149,7 +177,7 @@
       <div class="board-role">Chief Snack Officer (Referee Welfare)</div>
       <div class="board-name">Dr. Sam Osa</div>
     </div>
-
+ 
     <div class="box">
       <h2 class="section">Journal Metrics</h2>
       <div class="stats">
@@ -161,13 +189,13 @@
         <div><strong>&#8734;</strong><span>Cups of tea and coffee</span></div>
       </div>
     </div>
-
+ 
     <div class="box">
       <h2 class="section">Reviewer 2 Says</h2>
       <p class="r2" id="r2-quote"></p>
       <button class="btn-sm" id="r2-next" type="button">Another review</button>
     </div>
-
+ 
     <div class="box" id="submit">
       <h2 class="section">Submit a Paper</h2>
       <p style="margin:0 0 0.8rem">Proofs must be correct. Jokes are optional. No fees, but snacks for the referees are welcome.</p>
@@ -175,13 +203,13 @@
       <p style="margin:0.8rem 0 0;font-size:0.85rem"><a href="submit.html">Author guidelines</a></p>
     </div>
   </aside>
-
+ 
 </main>
-
+ 
 <footer>
   © 2026 Journal 401 · Published by LAB-401, “Best in the whole Universe”, Republic of 401, Milky Brew Galaxy · Released under CC BY 4.0<br>
   A journal made for fun. No real claims are made.
 </footer>
-
+ 
 </body>
 </html>
