@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>All Non-negative Integers Are Palindromes — Journal 401</title>
+  <link rel="stylesheet" href="../assets/style.css">
+  <script>
+    window.MathJax = { tex: { inlineMath: [['$','$'], ['\\(','\\)']] } };
+  </script>
+  <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+</head>
+<body>
+
+<div class="topbar"><div class="wrap">
+  <a href="../index.html">← Journal 401</a>
+  <span>Vol. 1, Issue 1 · December 2026</span>
+</div></div>
+
+<article class="article">
+  <div class="crumb"><a href="../index.html">Journal 401</a> › Volume 1 › Issue 1 › J401.2026.002</div>
+
+  <div class="type">Research Article</div>
+  <h1>All Non-negative Integers Are Palindromes</h1>
+  <div class="authors">Dr. Zero D. Visor</div>
+  <div class="affil">Lab 401</div>
+
+  <div class="dates">
+    <span><strong>Received:</strong> 21 December 2026</span>
+    <span><strong>Accepted:</strong> 22 December 2026</span>
+    <span><strong>Published:</strong> 22 December 2026</span>
+    <span><strong>Handling editor:</strong> Dr. I. Entity</span>
+    <span><strong>DOI:</strong> <a href="#cite">10.401/12321</a> (not really, but it is a palindrome)</span>
+  </div>
+
+  <div class="abstract">
+    <h2>Abstract</h2>
+    <p>A palindrome reads the same forwards and backwards, like <em>racecar</em>, <em>malayalam</em>
+       or $12321$. Only some numbers are palindromes in base 10. We show that this is the fault of
+       base 10. Every non-negative integer $n$ is a palindrome in every base $b &gt; n$. We then
+       improve this to base $n - 1$ for every $n \ge 3$, which, as far as we know, has
+       never been considered impressive by anyone.</p>
+    <p class="keywords"><strong>Keywords:</strong> palindromes; number bases; single digits; racecar; tea; coffee</p>
+  </div>
+
+  <h2>1. Introduction</h2>
+  <p>Fix a base $b \ge 2$. Every non-negative integer $n$ has a unique base-$b$ representation
+     $$n = (d_{k-1} \cdots d_0)_b = \sum_{i=0}^{k-1} d_i\, b^i,$$
+     with digits $0 \le d_i \le b-1$, and $d_{k-1} \neq 0$ when $n &gt; 0$; we write $0 = (0)_b$. We call $n$ a
+     <em>palindrome in base $b$</em> if $d_i = d_{k-1-i}$ for all $i$, that is, if its digits
+     read the same backwards.</p>
+  <p>The number $2026$ is not a palindrome in base 10. Many people find this upsetting. In this
+     paper we show that the problem is not with the number but with the base.</p>
+  <p>Our method follows our earlier solution of the P vs NP problem [2]: choose the right
+     setting, and a famous problem becomes one line long.</p>
+
+  <h2>2. Main Result</h2>
+
+  <div class="env">
+    <span class="label">Theorem 1.</span>
+    Let $n \ge 0$ be an integer and let $b \ge 2$ be a base with $b &gt; n$. Then $n$ is a
+    palindrome in base $b$.
+  </div>
+
+  <div class="env proof">
+    <span class="label">Proof.</span>
+    Since $0 \le n \le b - 1$, the base-$b$ representation of $n$ is the single digit $(n)_b$.
+    A single digit reads the same in both directions.
+    <span class="qed">$\blacksquare$</span>
+  </div>
+
+  <div class="env">
+    <span class="label">Example 2.</span>
+    In base $2027$, the number $2026$ is written as one digit, and is therefore a palindrome.
+    The year 2026 was a palindrome all along.
+  </div>
+
+  <h2>3. An Improvement</h2>
+  <p>A referee (Reviewer 2) objected that one-digit palindromes are "not real palindromes".
+     We answer with a two-digit result.</p>
+
+  <div class="env">
+    <span class="label">Theorem 3.</span>
+    Every integer $n \ge 3$ is a palindrome in base $n - 1$. Indeed, $n = (11)_{n-1}$.
+  </div>
+
+  <div class="env proof">
+    <span class="label">Proof.</span>
+    The base $b = n - 1 \ge 2$ is valid, and $1 \cdot b + 1 = n$, with both digits $1 \le b - 1$.
+    <span class="qed">$\blacksquare$</span>
+  </div>
+
+  <div class="env">
+    <span class="label">Example 4.</span>
+    $2026 = (11)_{2025}$.
+  </div>
+
+  <h2>4. Can We Do Better?</h2>
+  <p>A natural question is whether every $n$ is a palindrome in some base $b$ with
+     $2 \le b \le n - 2$. The answer is no. Numbers with no such base are called
+     <em>strictly non-palindromic</em>. They begin $0, 1, 2, 3, 4, 6, 11, 19, 47, 53, 79, \dots$
+     [1], and every one of them greater than $6$ is prime [1].</p>
+
+  <div class="env">
+    <span class="label">Conjecture 5 (Con Jecture).</span>
+    There are infinitely many strictly non-palindromic numbers.
+  </div>
+  <p>We have no proof. Dr. Con Jecture of our Editorial Board believes it strongly, which is his job.</p>
+
+  <h2>5. Conclusion</h2>
+  <p>Every non-negative integer is a palindrome; it only needs the right base. We hope this
+     result brings comfort to numbers that have felt left out.</p>
+
+  <h2>Acknowledgements</h2>
+  <p>The author thanks the word <em>malayalam</em> for being a palindrome, and the tea and coffee
+     suppliers of Lab 401, as always. He also thanks himself for citing his own earlier work [2].</p>
+
+  <h2>References</h2>
+  <ol class="refs">
+    <li>The On-Line Encyclopedia of Integer Sequences, "Strictly non-palindromic numbers," Sequence A016038. <a href="https://oeis.org/A016038">oeis.org/A016038</a></li>
+    <li>I. Entity, Z. D. Visor, A. Zebra, and R. V. Ur-Too, "NP = P if and only if P = 0 or N = 1," <em>Journal 401</em>, vol. 1, no. 1, pp. 1–1, 2026. DOI: 10.401/P(N-1)=0. <a href="https://journal-401.github.io/Journal-401/papers/j401-2026-001.html">Read it here</a></li>
+  </ol>
+
+  <h2 id="cite">How to Cite</h2>
+  <p>Z. D. Visor, "All non-negative integers are palindromes," <em>Journal 401</em>, vol. 1,
+     no. 1, pp. 2–2, 2026. DOI: 10.401/12321.</p>
+<pre class="bib">@article{visor2026palindromes,
+  title     = {All Non-negative Integers Are Palindromes},
+  author    = {Visor, Zero D.},
+  journal   = {Journal 401},
+  publisher = {LAB-401, ``Best in the whole Universe'', Republic of 401, Milky Brew Galaxy},
+  volume    = {1},
+  number    = {1},
+  pages     = {2--2},
+  year      = {2026},
+  doi       = {10.401/12321},
+  note      = {J401.2026.002}
+}</pre>
+
+  <p class="footnote">This is a humorous article. The mathematics in it is correct, which is
+     the most worrying part.</p>
+</article>
+
+<footer>© 2026 Journal 401 · Published by LAB-401, “Best in the whole Universe”, Republic of 401, Milky Brew Galaxy · Released under CC BY 4.0</footer>
+
+</body>
+</html>

@@ -1,6 +1,6 @@
 // ===== Journal 401 settings =====
 // Change this ONE line to your GitHub username and repository name.
-const JOURNAL_REPO = "kkantacs/Journal-401";
+const JOURNAL_REPO = "Journal-401/Journal-401";
 
 // Links built from the setting above (no need to edit).
 const SUBMIT_URL   = `https://github.com/${JOURNAL_REPO}/issues/new?template=submission.yml`;

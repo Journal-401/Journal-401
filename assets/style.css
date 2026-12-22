@@ -244,3 +244,16 @@ footer {
 .wisdom-label { font-family: var(--sans); font-size: 0.72rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--accent); margin-bottom: 0.6rem; }
 .wisdom blockquote { margin: 0; font-size: 1.25rem; line-height: 1.6; }
 .wisdom figcaption { margin-top: 0.7rem; font-size: 0.88rem; font-style: italic; color: var(--muted); }
+
+/* Serious Zone */
+.serious { margin: 2.4rem 0 0; border: 2px solid #1f4e79; background: #f2f7fc; scroll-margin-top: 1rem; }
+.serious-tape { font-family: var(--sans); font-size: 0.78rem; font-weight: 700; letter-spacing: 0.08em;
+  text-transform: uppercase; color: #1d1d1f; padding: 0.5rem 1rem;
+  background: repeating-linear-gradient(135deg, #f5c518 0 14px, #ffd84d 14px 28px); border-bottom: 2px solid #1f4e79; }
+.serious-body { padding: 1.2rem 1.4rem 1rem; }
+.serious-body h2 { margin: 0 0 0.3rem; color: #1f4e79; font-size: 1.5rem; }
+.serious-when { display: inline-block; margin: 0 0 1rem; padding: 0.25rem 0.7rem; background: #1f4e79; color: #fff;
+  font-family: var(--sans); font-size: 0.85rem; font-weight: 600; border-radius: 3px; }
+.serious-body ol { padding-left: 1.3rem; }
+.serious-body li { margin-bottom: 0.4rem; }
+.serious-note { font-size: 0.92rem; color: var(--muted); border-left: 3px solid #1f4e79; padding-left: 0.8rem; }
