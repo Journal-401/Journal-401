@@ -12,16 +12,20 @@
     /* Serious Zone as a full-width band above the main content */
     .serious-band { padding: 2rem 1.25rem 0; }
     .serious-band .serious { margin: 0; }
-    .serious-head { display: flex; gap: 1.5rem; justify-content: space-between; align-items: flex-start; flex-wrap: wrap; margin-bottom: 0.8rem; }
+    .serious-head { display: flex; gap: 1.5rem; justify-content: space-between; align-items: flex-start; margin-bottom: 0.8rem; }
+    .serious-head > div:first-child { flex: 1 1 auto; min-width: 0; }
     .serious-sub { margin: 0; color: var(--muted); font-style: italic; }
-    .serious-side { text-align: right; }
+    .serious-side { flex: 0 0 auto; text-align: right; display: flex; flex-direction: column; align-items: flex-end; }
     .serious-side .serious-when { margin: 0 0 0.3rem; }
     .serious-start { margin: 0 0 0.7rem; font-family: var(--sans); font-size: 0.85rem; font-weight: 600; color: #1f4e79; }
     .serious details { margin: 0.6rem 0; }
     .serious summary { cursor: pointer; font-family: var(--sans); font-size: 0.9rem; font-weight: 600; color: #1f4e79; }
     .serious-close { margin-bottom: 0.2rem; }
-    .serious .btn { background: #1f4e79; border-color: #1f4e79; }
-    @media (max-width: 760px) { .serious-side { text-align: left; } }
+    .serious .btn { text-decoration: none; }
+    @media (max-width: 760px) {
+      .serious-head { flex-direction: column; gap: 0.8rem; }
+      .serious-side { text-align: left; align-items: flex-start; }
+    }
   </style>
 </head>
 <body>
