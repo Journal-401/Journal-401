@@ -7,29 +7,34 @@
   <link rel="stylesheet" href="assets/style.css">
   <script src="assets/config.js"></script>
   <script src="assets/fun.js"></script>
+  <style>
+    /* Masonry layout: each box is as tall as its content, and boxes pack into columns. */
+    .meme-grid { display: block; columns: 3 290px; column-gap: 1.4rem; }
+    .meme { break-inside: avoid; margin: 0 0 1.4rem; }
+  </style>
 </head>
 <body>
-
+ 
 <div class="topbar"><div class="wrap">
   <a href="index.html">← Journal 401</a>
   <span>Supplementary Material · Not peer reviewed (on purpose)</span>
 </div></div>
-
+ 
 <header class="masthead"><div class="wrap">
   <div class="logo">LAB 401</div>
   <h1>Supplementary Material</h1>
   <p class="tagline">Figures S1–S12. The real reason anyone reads this journal.</p>
 </div></header>
-
+ 
 <main class="wrap meme-grid">
-
+ 
   <div class="meme two-panel">
     <h3>Figure S1 · Methods</h3>
     <div class="no"><span class="emo">🙅</span><span>50 years of complexity theory, oracles, circuit lower bounds</span></div>
     <div class="yes"><span class="emo">👉😎</span><span>Factor out $P$</span></div>
     <div class="fig">Fig. S1. The authors' preferred approach to Millennium Problems.</div>
   </div>
-
+ 
   <div class="meme brain">
     <h3>Figure S2 · Galaxy Brain</h3>
     <div><span class="b">🧠</span>P ≠ NP, probably</div>
@@ -38,7 +43,7 @@
     <div><span class="b">🧠</span>(N − 1)P = 0, so P = 0 or N = 1</div>
     <div class="fig">Fig. S2. Brain size grows as rigour decreases.</div>
   </div>
-
+ 
   <div class="meme">
     <h3>Figure S3 · Nobody:</h3>
     <p><strong>Nobody:</strong></p>
@@ -46,14 +51,14 @@
     <p><strong>Reviewer 2:</strong> “Have you tried it with a quantum computer?”</p>
     <div class="fig">Fig. S3. Observed in 100% of Lab 401 submissions.</div>
   </div>
-
+ 
   <div class="meme">
     <h3>Figure S4 · Reviewer 2 Generator</h3>
     <p class="r2" id="r2-quote"></p>
     <button class="btn-sm" id="r2-next" type="button">Generate new review</button>
     <div class="fig">Fig. S4. Every review is real in at least one universe.</div>
   </div>
-
+ 
   <div class="meme">
     <h3>Table S5 · Accepted Proof Techniques</h3>
     <ul style="margin:0;padding-left:1.1rem;font-size:0.93rem">
@@ -69,14 +74,14 @@
     </ul>
     <div class="fig">Table S5. Based on the Journal 401 style guide, v0.0.1.</div>
   </div>
-
+ 
   <div class="meme">
     <h3>Figure S6 · Expectation vs Reality</h3>
     <p><strong>Expectation (Year 1 of PhD):</strong> solve P vs NP, win Fields Medal, retire early.</p>
     <p><strong>Reality (Year 4 of PhD):</strong> spent 3 hours finding a missing <code>}</code> in LaTeX.</p>
     <div class="fig">Fig. S6. Sample size: everyone in Lab 401.</div>
   </div>
-
+ 
   <div class="meme chat">
     <h3>Figure S7 · Conversation with LaTeX</h3>
     <p class="b">Please compile.</p>
@@ -87,7 +92,7 @@
     <p class="a">Missing $ inserted.</p>
     <div class="fig">Fig. S7. A toxic relationship, ongoing since 1984.</div>
   </div>
-
+ 
   <div class="meme err">
     <h3>Figure S8 · Error 401</h3>
     <div class="code">401</div>
@@ -95,7 +100,7 @@
     <p style="font-size:0.85rem;color:var(--muted);margin:0">This proof is not authorized to be correct.<br>Please bring tea and try again.</p>
     <div class="fig">Fig. S8. Why we named the lab 401. (We didn't. But now we did.)</div>
   </div>
-
+ 
   <div class="meme">
     <h3>Figure S9 · Thesis Progress</h3>
     <div class="progress"><span></span></div>
@@ -103,14 +108,14 @@
       <span style="color:var(--muted)">Estimated time left: 2 more years</span></p>
     <div class="fig">Fig. S9. The last 1% takes 90% of the time.</div>
   </div>
-
+ 
   <div class="meme">
     <h3>Figure S10 · Reviewer Bingo</h3>
     <div class="bingo" id="bingo"></div>
     <div id="bingo-msg"></div>
     <div class="fig">Fig. S10. Click every comment you received. Five in a row wins a samosa.</div>
   </div>
-
+ 
   <div class="meme">
     <h3>Figure S11 · Me vs Also Me</h3>
     <p><strong>Me at 9 AM:</strong> Today I will prove the conjecture.</p>
@@ -119,7 +124,7 @@
     <p><strong>Me at 11 PM:</strong> Today I changed the font of the title. 🎉</p>
     <div class="fig">Fig. S11. A typical day in Lab 401.</div>
   </div>
-
+ 
   <div class="meme">
     <h3>Figure S12 · Is This a Proof? 🦋</h3>
     <p>🧑‍🎓 → 🦋 “Is this a proof?”</p>
@@ -127,14 +132,14 @@
     <p style="font-size:0.9rem;color:var(--muted)">Status: submitted to Journal 401. Accepted.</p>
     <div class="fig">Fig. S12. Our acceptance rate remains 100%.</div>
   </div>
-
+ 
 </main>
-
+ 
 <footer>
   © 2026 Journal 401 · Published by LAB-401, “Best in the whole Universe”, Republic of 401, Milky Brew Galaxy<br>Supplementary material is not covered by any warranty, including mathematical correctness.<br>
   <a href="#" data-toast="Q.E.D. = Quite Easily Done ∎">What does Q.E.D. mean?</a>
 </footer>
-
+ 
 <script>
   window.MathJax = { tex: { inlineMath: [['$','$']] } };
   const cells = ["Please cite my paper","Not novel","Add more experiments","Typo on page 3","What about quantum?",
