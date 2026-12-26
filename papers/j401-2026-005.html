@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Every Graph Is Planar — Journal 401</title>
+  <link rel="stylesheet" href="../assets/style.css">
+  <script>
+    window.MathJax = { tex: { inlineMath: [['$','$'], ['\\(','\\)']] } };
+  </script>
+  <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+  <style>
+    .r2box { background: #fbf7ef; border-left: 4px solid #b8860b; padding: 0.8rem 1.1rem; margin: 1rem 0; }
+    .r2box p { margin: 0.4rem 0; }
+    .fig401 { margin: 1.6rem 0; text-align: center; }
+    .fig401 svg { width: 100%; height: auto; max-width: 600px; }
+    .fig401 figcaption { font-size: 0.88rem; color: var(--muted); margin-top: 0.4rem; text-align: left; }
+    .fig401 figcaption b { color: var(--ink); }
+  </style>
+</head>
+<body>
+
+<div class="topbar"><div class="wrap">
+  <a href="../index.html">← Journal 401</a>
+  <span>Vol. 1, Issue 1 · December 2401</span>
+</div></div>
+
+<article class="article">
+  <div class="crumb"><a href="../index.html">Journal 401</a> › Volume 1 › Issue 1 › J401.2026.005</div>
+
+  <div class="type">Research Article</div>
+  <h1>Every Graph Is Planar</h1>
+  <div class="authors">Dr. Zero D. Visor</div>
+  <div class="affil">Lab 401, Department of Counterexamples</div>
+
+  <div class="dates">
+    <span><strong>Received:</strong> 27 December 2026</span>
+    <span><strong>Accepted:</strong> 27 December 2026</span>
+    <span><strong>Published:</strong> 27 December 2026</span>
+    <span><strong>Handling editor:</strong> Dr. Zero D. Visor (also the author; the review process had no crossings)</span>
+    <span><strong>DOI:</strong> <a href="#cite">10.401/K5-on-a-mug</a></span>
+  </div>
+
+  <div class="abstract">
+    <h2>Abstract</h2>
+    <p>Since 1930, graph theory has kept a most-wanted list with two names on it, $K_5$ and $K_{3,3}$,
+       the graphs that cannot be drawn flat without two edges crossing. The author, who as Head of the
+       Department of Counterexamples has relied on these two graphs for years, now regretfully lets them go. We prove that every graph is planar, in
+       three independent ways, each correct and each slightly unfair: up to homotopy, on a plane with
+       enough handles, and in a plane that is thick enough. In particular, $K_5$ is planar on the Lab 401
+       coffee mug. We conclude that non-planarity was never a property of graphs, only a property of
+       insufficiently equipped planes.</p>
+    <p class="keywords"><strong>Keywords:</strong> planarity; Kuratowski; handles; coffee mugs; counterexamples; tea; coffee</p>
+  </div>
+
+  <h2>1. Introduction</h2>
+  <p>A graph is <em>planar</em> if it can be drawn on a sheet of paper with no two edges crossing.
+     In 1930, Kuratowski showed that a graph is planar exactly when it does not contain a copy of one of
+     two forbidden graphs, the complete graph $K_5$ and the "three houses, three utilities" graph
+     $K_{3,3}$ [5]. Since then, generations of students have tried to connect three houses to water,
+     gas and electricity without crossing pipes. All have failed. Most have also spilled coffee on
+     the drawing.</p>
+  <p>As Head of the Department of Counterexamples, the author has a professional interest in $K_5$ and
+     $K_{3,3}$: they are the department's two most famous employees, wheeled out whenever anybody claims
+     that every graph is planar. The author recently claimed exactly that, wheeled them out, and found
+     they could be drawn flat after all. This paper is his letter of resignation from his own
+     department, which he has also signed as handling editor.</p>
+  <h2>2. A Short History of Lab 401</h2>
+  <p>This paper stands on the shoulders of four earlier Lab 401 papers, two of which were written by the
+     present author, who would like that noted. In [1], NP = P was proved with one line of algebra. Paper
+     [2] made every number a palindrome, and [3] made every graph a bouquet. Paper [4] showed that some
+     problems can be solved without reading them; we have tried to repay the favour by writing a paper that
+     can be understood without reading it. The title is the whole result.</p>
+  <p>We do not know how this section is connected to the rest of the paper. We have checked, however,
+     that it fits perfectly on a plane.</p>
+
+  <h2>3. Planar up to Homotopy</h2>
+  <p>Our first proof is borrowed, with gratitude, from [3].</p>
+
+  <div class="env">
+    <span class="label">Theorem 1.</span>
+    Every connected graph is equivalent, up to homotopy, to a planar graph.
+  </div>
+
+  <div class="env proof">
+    <span class="label">Proof.</span>
+    By [3, Theorem 2], every connected graph is equivalent to a bouquet of loops tied at one point. A
+    bouquet can be drawn flat: draw the loops as petals around the point, one after another, with no
+    crossings.
+    <span class="qed">$\blacksquare$</span>
+  </div>
+
+  <p>So $K_5$, after contracting a spanning tree, is a flower with six petals, and a flower lies
+     perfectly flat on a table. Florists have known this for centuries. Graph theorists were not
+     consulted, because the florists did not know their phone number.</p>
+
+  <h2>4. Planar on a Plane with Handles</h2>
+  <p>Our second proof upgrades the plane. A <em>handle</em> is a small bridge glued onto a surface,
+     like the handle of a mug. One edge can pass over the bridge while the other passes under it.</p>
+
+  <div class="env">
+    <span class="label">Theorem 2.</span>
+    Every finite graph can be drawn without crossings on a plane with enough handles. More precisely,
+    a graph drawn in the plane with $c$ crossings can be drawn with no crossings on a plane with $c$
+    handles.
+  </div>
+
+  <div class="env proof">
+    <span class="label">Proof.</span>
+    Every finite graph can be drawn in the plane with finitely many crossings, each between two edges.
+    At each crossing, glue a handle onto the plane and send one of the two edges over it. That crossing
+    disappears, and no new one is created. Repeat $c$ times.
+    <span class="qed">$\blacksquare$</span>
+  </div>
+
+  <div class="env">
+    <span class="label">Corollary 3 (Kuratowski's villains, rehabilitated).</span>
+    $K_5$ and $K_{3,3}$ are planar on a coffee mug.
+  </div>
+
+  <div class="env proof">
+    <span class="label">Proof.</span>
+    Each of them can be drawn in the plane with exactly one crossing (Figure 1). By Theorem 2, one
+    handle is enough. A plane with one handle is a torus, and so, topologically, is a coffee mug.
+    <span class="qed">$\blacksquare$</span>
+  </div>
+
+  <figure class="fig401">
+    <svg viewBox="0 0 560 240" role="img" aria-label="K5 and K3,3, each drawn with a single crossing, which is circled and marked as the place to add a handle" xmlns="http://www.w3.org/2000/svg">
+      <!-- K5 -->
+      <g stroke="#1d1d1f" stroke-width="2" fill="none" stroke-linecap="round">
+        <line x1="60" y1="180" x2="180" y2="180"/><line x1="180" y1="180" x2="180" y2="60"/>
+        <line x1="180" y1="60" x2="60" y2="60"/><line x1="60" y1="60" x2="60" y2="180"/>
+        <line x1="120" y1="160" x2="60" y2="180"/><line x1="120" y1="160" x2="180" y2="180"/>
+        <line x1="120" y1="160" x2="180" y2="60"/><line x1="120" y1="160" x2="60" y2="60"/>
+        <line x1="60" y1="180" x2="180" y2="60"/>
+        <path d="M180,180 Q300,-60 60,60"/>
+      </g>
+      <g fill="#1d1d1f"><circle cx="60" cy="180" r="5"/><circle cx="180" cy="180" r="5"/><circle cx="180" cy="60" r="5"/><circle cx="60" cy="60" r="5"/><circle cx="120" cy="160" r="5"/></g>
+      <circle cx="105" cy="135" r="11" fill="none" stroke="#7a1f2b" stroke-width="2.5"/>
+      <text x="140" y="222" font-family="Georgia, serif" font-size="13" fill="#5f6368" text-anchor="middle">K₅, one crossing</text>
+      <!-- K3,3 -->
+      <g stroke="#1d1d1f" stroke-width="2" fill="none" stroke-linecap="round">
+        <polygon points="430,40 491,75 491,145 430,180 369,145 369,75"/>
+        <line x1="430" y1="40" x2="430" y2="180"/>
+        <line x1="369" y1="145" x2="491" y2="75"/>
+        <path d="M491,145 C560,240 260,230 300,120 Q320,70 369,75" />
+      </g>
+      <g><circle cx="430" cy="40" r="6" fill="#1d1d1f"/><circle cx="491" cy="145" r="6" fill="#1d1d1f"/><circle cx="369" cy="145" r="6" fill="#1d1d1f"/>
+         <circle cx="491" cy="75" r="6" fill="#fff" stroke="#1d1d1f" stroke-width="2"/><circle cx="430" cy="180" r="6" fill="#fff" stroke="#1d1d1f" stroke-width="2"/><circle cx="369" cy="75" r="6" fill="#fff" stroke="#1d1d1f" stroke-width="2"/></g>
+      <circle cx="430" cy="110" r="11" fill="none" stroke="#7a1f2b" stroke-width="2.5"/>
+      <text x="430" y="232" font-family="Georgia, serif" font-size="13" fill="#5f6368" text-anchor="middle">K₃,₃, one crossing</text>
+    </svg>
+    <figcaption><b>Figure 1.</b> Kuratowski's two villains, each drawn with a single crossing (circled). Glue one
+      handle over each circle and the crossing is gone. In Lab 401 the handle is supplied by a coffee mug,
+      ideally one that has been emptied first.</figcaption>
+  </figure>
+
+  <p>We note that $K_5$ on the mug has $0$ crossings and $1$ handle. In the notation of [1], this is
+     "$P = 0$ and $N = 1$" at the same time, which [1] only promised as alternatives. We regard this as
+     overachieving.</p>
+
+  <h2>5. Planar in a Thick Plane</h2>
+  <p>Our third proof takes the most direct approach: it makes the plane thicker.</p>
+
+  <div class="env">
+    <span class="label">Theorem 4.</span>
+    Every finite graph can be drawn in three-dimensional space with straight edges and no crossings.
+  </div>
+
+  <div class="env proof">
+    <span class="label">Proof.</span>
+    Put the $k$-th vertex at the point $(k, k^2, k^3)$ and draw every edge as a straight segment. Two
+    edges with four different endpoints cannot meet: if they did, their four endpoints would lie in one
+    plane, but no plane contains four points of the curve $(t, t^2, t^3)$, since a plane meets it where a
+    polynomial of degree at most $3$ vanishes. Two edges that share an endpoint meet only there, because
+    no three points of the curve lie on one line.
+    <span class="qed">$\blacksquare$</span>
+  </div>
+
+  <p>In other words, every graph is planar, provided the plane is about as thick as the graph is wide.
+     Engineers call this "using the third dimension". Graph theorists call it "cheating". We call it a
+     thick plane, and note that the Lab 401 desks, covered in papers, already qualify.</p>
+
+  <h2>6. Further Consequences</h2>
+  <ol>
+    <li><strong>Blind algorithms.</strong> The question "Is this graph planar on some plane with handles?"
+        always has the answer yes, by Theorem 2. So it lies in the class $\mathcal{O}(0)$ of [4], and is
+        solved by BLIND-YES without looking at the graph. Kuratowski looked at the graph. This is why his
+        paper is longer.</li>
+    <li><strong>Housekeeping.</strong> In this paper, all non-planar graphs disappear. At the current rate,
+        Lab 401 will have deleted mathematics by the end of Volume 1, and we will finally have time for
+        coffee.</li>
+  </ol>
+
+  <h2>7. Response to Reviewer 2</h2>
+  <div class="r2box">
+    <p><strong>Reviewer 2:</strong> A torus is not a plane.</p>
+    <p><strong>Author:</strong> It is a plane with a handle. So is a mug, and nobody complains when we
+       drink from one.</p>
+    <p><strong>Reviewer 2:</strong> Three-dimensional space is not a plane either.</p>
+    <p><strong>Author:</strong> It is a plane with ambition.</p>
+    <p><strong>Reviewer 2:</strong> Kuratowski proved that $K_5$ is not planar.</p>
+    <p><strong>Author:</strong> On paper. We used a mug.</p>
+    <p><strong>Reviewer 2:</strong> I would like to see the three houses connected to their utilities.</p>
+    <p><strong>Author:</strong> Please see Figure 1. The plumber has added a handle.</p>
+  </div>
+
+  <h2>8. Open Problems</h2>
+  <ol>
+    <li>What is the smallest number of handles a graph needs? (This is called its genus, and it is a
+        real and difficult question. We were hoping somebody else would answer it.)</li>
+    <li>Is there a graph that is not planar even on a mug? (Yes; $K_8$ needs two handles. We recommend a
+        mug with two handles, and two hands.)</li>
+    <li>Can the Department of Counterexamples survive this paper? It has lost $K_5$ and $K_{3,3}$. It
+        still has the Petersen graph, which by [3] is the same as $K_5$, so possibly not.</li>
+  </ol>
+
+  <h2>9. Conclusion</h2>
+  <p>Every graph is planar: up to homotopy, on a plane with enough handles, and in a plane that is
+     thick enough. Kuratowski's two forbidden graphs are planar on a coffee mug, and we have removed them
+     from the most-wanted list. Non-planarity, we conclude, was never the fault of the graphs. It was the
+     fault of the paper.</p>
+
+  <h2>Acknowledgements</h2>
+  <p>The author thanks Kuratowski, for providing two villains worth defeating; the Lab 401 coffee mug,
+     for serving as both a torus and a coffee mug; and the tea and coffee suppliers of Lab 401, whose
+     pipes, unlike the utilities in Figure 1, have never been connected without crossing.</p>
+
+  <h2>References</h2>
+  <ol class="refs">
+    <li>I. Entity, "NP = P if and only if P = 0 or N = 1," <em>Journal 401</em>, vol. 1, no. 1, pp. 1–1, 2026. DOI: 10.401/P(N-1)=0. <a href="https://journal-401.github.io/Journal-401/papers/j401-2026-001.html">Read it here</a></li>
+    <li>Z. D. Visor, "All non-negative integers are palindromes," <em>Journal 401</em>, vol. 1, no. 1, pp. 2–2, 2026. DOI: 10.401/12321. <a href="https://journal-401.github.io/Journal-401/papers/j401-2026-002.html">Read it here</a></li>
+    <li>Z. D. Visor, "Every connected graph is a bouquet," <em>Journal 401</em>, vol. 1, no. 1, pp. 3–3, 2026. DOI: 10.401/E-V+1. <a href="https://journal-401.github.io/Journal-401/papers/j401-2026-003.html">Read it here</a></li>
+    <li>I. Entity, "The complexity class $\mathcal{O}(0)$: problems solved in one second, in the mind, blindly," <em>Journal 401</em>, vol. 1, no. 1, pp. 4–4, 2026. DOI: 10.401/0. <a href="https://journal-401.github.io/Journal-401/papers/j401-2026-004.html">Read it here</a></li>
+    <li>C. Kuratowski, "Sur le problème des courbes gauches en topologie," <em>Fundamenta Mathematicae</em>, vol. 15, pp. 271–283, 1930.</li>
+  </ol>
+
+  <h2 id="cite">How to Cite</h2>
+  <p>Z. D. Visor, "Every graph is planar," <em>Journal 401</em>, vol. 1, no. 1, pp. 5–5, 2026.
+     DOI: 10.401/K5-on-a-mug.</p>
+<pre class="bib">@article{visor2026planar,
+  title     = {Every Graph Is Planar},
+  author    = {Visor, Zero D.},
+  journal   = {Journal 401},
+  publisher = {LAB-401, ``Best in the whole Universe'', Republic of 401, Milky Brew Galaxy},
+  volume    = {1},
+  number    = {1},
+  pages     = {5--5},
+  year      = {2026},
+  doi       = {10.401/K5-on-a-mug},
+  note      = {J401.2026.005}
+}</pre>
+
+  <p class="footnote">This is a humorous article. Theorems 1, 2 and 4 are true, and so is Kuratowski's
+     theorem: on an ordinary flat plane, $K_5$ and $K_{3,3}$ cannot be drawn without crossings.</p>
+</article>
+
+<footer>© 2026 Journal 401 · Published by LAB-401, “Best in the whole Universe”, Republic of 401, Milky Brew Galaxy · Released under CC BY 4.0</footer>
+
+</body>
+</html>
