@@ -25,6 +25,7 @@ submit.html                         Author guidelines + "Submit your paper" butt
 editor.html                         Editor's Desk (locked, invited editors only; built from the private kit)
 papers/j401-2026-001.html           Paper 1: "NP = P if and only if P = 0 or N = 1"
 papers/j401-2026-002.html           Paper 2: "All Non-negative Integers Are Palindromes"
+papers/j401-2026-003.html           Paper 3: "Every Connected Graph Is a Bouquet"
 assets/style.css                    Shared style
 assets/config.js                    YOUR REPO NAME GOES HERE (one line)
 .github/ISSUE_TEMPLATE/             Submission form and referee report form
@@ -66,7 +67,7 @@ Note: submitters need a free GitHub account, and all submissions are public.
 
 ## 3. Publish an accepted paper
 
-1. Copy `papers/j401-2026-001.html` to a new file, for example `papers/j401-2026-003.html`.
+1. Copy `papers/j401-2026-001.html` to a new file, for example `papers/j401-2026-004.html`.
 2. Change the title, authors, dates, abstract and body. (Or link to the author's PDF instead.)
 3. On `index.html`, copy one `<article class="article-card">` block and point it to the new file.
 
