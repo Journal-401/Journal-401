@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>The Complexity Class 𝟎: Problems Solved in One Second, in the Mind, Blindly — Journal 401</title>
+  <title>The Complexity Class O(0): Problems Solved in One Second, in the Mind, Blindly — Journal 401</title>
   <link rel="stylesheet" href="../assets/style.css">
   <script>
     window.MathJax = { tex: { inlineMath: [['$','$'], ['\\(','\\)']] } };
@@ -21,7 +21,7 @@
   <div class="crumb"><a href="../index.html">Journal 401</a> › Volume 1 › Issue 1 › J401.2026.004</div>
 
   <div class="type">Research Article</div>
-  <h1>The Complexity Class 𝟎: Problems Solved in One Second, in the Mind, Blindly</h1>
+  <h1>The Complexity Class O(0): Problems Solved in One Second, in the Mind, Blindly</h1>
   <div class="authors">Dr. Ida Entity</div>
   <div class="affil">Lab 401 · Department of Thinking Very Quickly</div>
 
@@ -37,12 +37,12 @@
     <h2>Abstract</h2>
     <p>Every researcher knows the feeling: you hear a problem, you think for one second, and you
        answer with full confidence without looking at the details. We call this method
-       <em>blind thinking</em> and turn it into a complexity class, $\mathbf{0}$. A problem is in
-       $\mathbf{0}$ if a mind can solve it in at most one second without reading the input.
-       We prove that $\mathbf{0}$ contains exactly two problems, that it is strictly smaller than
-       $\mathrm{P}$, that randomness does not help, and that $\mathbf{0}$ is a copy of the field
+       <em>blind thinking</em> and turn it into a complexity class, $O(0)$. A problem is in
+       $O(0)$ if a mind can solve it in at most one second without reading the input.
+       We prove that $O(0)$ contains exactly two problems, that it is strictly smaller than
+       $\mathrm{P}$, that randomness does not help, and that $O(0)$ is a copy of the field
        $\mathbb{F}_2$. We give blind algorithms for problems from all earlier papers of this journal,
-       including the palindrome problem. In $\mathbf{0}$, the P vs NP question of [1] can be checked completely,
+       including the palindrome problem. In $O(0)$, the P vs NP question of [1] can be checked completely,
        in one second, blindly. We also show that if we only ask the mind to be <em>confident</em>,
        not correct, then every problem becomes easy, which explains most seminars.</p>
     <p class="keywords"><strong>Keywords:</strong> complexity theory; blind thinking; trivial languages; $\mathbb{F}_2$; confidence; tea</p>
@@ -57,7 +57,7 @@
      The answer is given with total confidence. We call this <em>blind thinking</em>.</p>
   <p>In this paper we define the class of problems that blind thinking solves correctly, and
      we find all of them. There are two. We then show, in Section 4, that the earlier papers of
-     this journal [1, 2, 3] are full of problems in $\mathbf{0}$, and give a blind algorithm for each.</p>
+     this journal [1, 2, 3] are full of problems in $O(0)$, and give a blind algorithm for each.</p>
 
   <h2>2. Definitions</h2>
   <p>Fix an alphabet $\Sigma = \{0, 1\}$. A <em>language</em> (or problem) is a set
@@ -71,8 +71,8 @@
   </div>
 
   <div class="env">
-    <span class="label">Definition 2 (the class 𝟎).</span>
-    A language $L$ is in $\mathbf{0}$ if there is a deterministic blind mind machine $M$ such that,
+    <span class="label">Definition 2 (the class O(0)).</span>
+    A language $L$ is in $O(0)$ if there is a deterministic blind mind machine $M$ such that,
     for every $x \in \Sigma^*$,
     $$M(x) = 1 \iff x \in L.$$
   </div>
@@ -83,7 +83,7 @@
 
   <div class="env">
     <span class="label">Theorem 1 (complete classification).</span>
-    $$\mathbf{0} = \{\, \varnothing,\ \Sigma^* \,\}.$$
+    $$O(0) = \{\, \varnothing,\ \Sigma^* \,\}.$$
   </div>
 
   <div class="env proof">
@@ -91,7 +91,7 @@
     Let $M$ be a deterministic blind mind machine. It reads no symbol of its input, so its
     computation is the same for every input. Hence $M$ outputs the same bit $b$ for every $x$.
     If $b = 1$, then $M$ accepts every string and decides $\Sigma^*$. If $b = 0$, then $M$ rejects
-    every string and decides $\varnothing$. So every language in $\mathbf{0}$ is $\varnothing$ or
+    every string and decides $\varnothing$. So every language in $O(0)$ is $\varnothing$ or
     $\Sigma^*$.<br>
     Conversely, the machine "always say yes" decides $\Sigma^*$, and the machine "always say no"
     decides $\varnothing$. Both finish well within one second, even after lunch.
@@ -103,16 +103,16 @@
      the two questions "Is this problem hard?" and "Is the coffee machine working?"</p>
 
   <div class="env">
-    <span class="label">Corollary 2 (𝟎 ≠ P).</span>
-    $\mathbf{0} \subsetneq \mathrm{P}$.
+    <span class="label">Corollary 2 (O(0) ≠ P).</span>
+    $O(0) \subsetneq \mathrm{P}$.
   </div>
 
   <div class="env proof">
     <span class="label">Proof.</span>
-    Both $\varnothing$ and $\Sigma^*$ are in $\mathrm{P}$, so $\mathbf{0} \subseteq \mathrm{P}$.
+    Both $\varnothing$ and $\Sigma^*$ are in $\mathrm{P}$, so $O(0) \subseteq \mathrm{P}$.
     The language $L_1 = \{x : x \text{ begins with } 1\}$ is in $\mathrm{P}$: read the first symbol.
     But $L_1$ is neither $\varnothing$ nor $\Sigma^*$, since $1 \in L_1$ and $0 \notin L_1$.
-    So $L_1 \notin \mathbf{0}$ by Theorem 1.
+    So $L_1 \notin O(0)$ by Theorem 1.
     <span class="qed">$\blacksquare$</span>
   </div>
 
@@ -120,17 +120,17 @@
      proved in Lab 401. The proof reads one symbol, which is one more than we usually read.</p>
 
   <div class="env">
-    <span class="label">Remark 3 (𝟎 is not O(1)).</span>
+    <span class="label">Remark 3 (O(0) is not O(1)).</span>
     A constant-time machine may read a constant number of input symbols, so it decides $L_1$.
-    Hence $\mathbf{0}$ is strictly smaller than the class of problems solvable in constant time.
+    Hence $O(0)$ is strictly smaller than the class of problems solvable in constant time.
     Reading even one symbol is a big step. Please don't tell the students.
   </div>
 
   <h2>4. Examples: Blind Algorithms from Journal 401</h2>
-  <p>Theorem 1 says that a problem is in $\mathbf{0}$ exactly when its answer never depends on the input.
+  <p>Theorem 1 says that a problem is in $O(0)$ exactly when its answer never depends on the input.
      Such problems are not rare. In fact, every earlier paper of Journal 401 [1, 2, 3] proves that some
      natural-looking question always has the answer "yes". Each of these theorems therefore gives a
-     problem in $\mathbf{0}$, together with its blind algorithm.</p>
+     problem in $O(0)$, together with its blind algorithm.</p>
   <p>As usual for such problems, we assume that the input is a valid encoding (a number, a graph, a
      ring element). This is called a <em>promise problem</em>. A blind mind never checks the promise
      anyway.</p>
@@ -146,7 +146,7 @@
     $b \ge 2$ in which $n$ is a palindrome?<br>
     By Theorem 1 of [2], $n$ is a palindrome in every base $b > n$, for example $b = n + 2$. So the
     answer is always "yes", and BLIND-YES solves the problem. Hence
-    $$\text{PALINDROME-SOMEWHERE} \in \mathbf{0}.$$
+    $$\text{PALINDROME-SOMEWHERE} \in O(0).$$
   </div>
   <p>For example, a blind mind asked "Is $2026$ a palindrome in some base?" answers "yes" in one second.
      It is right: $2026$ is a single digit in base $2027$ [2, Example 2].</p>
@@ -156,14 +156,14 @@
     <strong>PALINDROME-ONE-LESS.</strong> Input: an integer $n \ge 3$. Question: is $n$ a palindrome
     in base $n - 1$?<br>
     By Theorem 3 of [2], $n = (11)_{n-1}$, so the answer is always "yes". Hence
-    PALINDROME-ONE-LESS $\in \mathbf{0}$. For instance, $2026 = (11)_{2025}$ [2, Example 4].
+    PALINDROME-ONE-LESS $\in O(0)$. For instance, $2026 = (11)_{2025}$ [2, Example 4].
   </div>
 
   <div class="env">
     <span class="label">Non-example (base 10).</span>
     <strong>PALINDROME-BASE-10.</strong> Input: $n \ge 0$. Question: is $n$ a palindrome in base 10?
     Here $11$ is a "yes" instance and $12$ is a "no" instance, so the answer depends on the input, and
-    by Theorem 1 the problem is <em>not</em> in $\mathbf{0}$. It is in $\mathrm{P}$: read the digits.
+    by Theorem 1 the problem is <em>not</em> in $O(0)$. It is in $\mathrm{P}$: read the digits.
     As [2] already observed, this is the fault of base 10.
   </div>
 
@@ -172,10 +172,10 @@
     <strong>IS-A-BOUQUET.</strong> Input: a connected graph $G$. Question: is $G$ equivalent to some
     bouquet of circles?<br>
     By Theorem 2 of [3], every connected graph is equivalent to the bouquet $B_m$ with $m = E - V + 1$.
-    So the answer is always "yes", and IS-A-BOUQUET $\in \mathbf{0}$. The same holds for the question
+    So the answer is always "yes", and IS-A-BOUQUET $\in O(0)$. The same holds for the question
     "Is this tree equivalent to a point?" [3, Corollary 4].
   </div>
-  <p>Note that the <em>harder</em> question "Is $G$ equivalent to $B_1$?" is not in $\mathbf{0}$: a
+  <p>Note that the <em>harder</em> question "Is $G$ equivalent to $B_1$?" is not in $O(0)$: a
      triangle says yes and a tree says no. It is in $\mathrm{P}$, since by [3, Theorem 3] it only needs
      one subtraction, $E - V$. A blind mind cannot subtract numbers it has not read.</p>
 
@@ -184,27 +184,27 @@
     <strong>EASY-P-VS-NP.</strong> Input: an element $N$ of a ring with identity and no zero divisors.
     Question: with $P = 0$, is $NP = P$?<br>
     By Theorem 1 of [1], the case $P = 0$ always gives $NP = P$. So the answer is always "yes", and
-    EASY-P-VS-NP $\in \mathbf{0}$. A blind mind solves this version of P vs NP without looking at $N$.
+    EASY-P-VS-NP $\in O(0)$. A blind mind solves this version of P vs NP without looking at $N$.
   </div>
-  <p>The full question "Given $N$ and $P$, is $NP = P$?" is not in $\mathbf{0}$, because in $\mathbb{Z}$
+  <p>The full question "Given $N$ and $P$, is $NP = P$?" is not in $O(0)$, because in $\mathbb{Z}$
      the pair $(N, P) = (1, 5)$ says yes and $(2, 5)$ says no. Here, unfortunately, one must read the input.</p>
 
   <div class="env">
     <span class="label">Summary.</span>
-    Every main theorem of the form "every $X$ has property $Y$" gives a problem in $\mathbf{0}$:
+    Every main theorem of the form "every $X$ has property $Y$" gives a problem in $O(0)$:
     "Does this $X$ have property $Y$?" The proof of the theorem is hard. The algorithm is BLIND-YES.
-    In this sense, Journal 401 has so far published three papers on class $\mathbf{0}$ without knowing it.
+    In this sense, Journal 401 has so far published three papers on class $O(0)$ without knowing it.
   </div>
 
   <h2>5. Randomness Does Not Help the Blind Mind</h2>
-  <p>A natural question: can a blind mind do better by tossing a coin? Let $\mathbf{B0}$ be the
+  <p>A natural question: can a blind mind do better by tossing a coin? Let $\mathrm{BO}(0)$ be the
      class of languages $L$ for which some <em>randomised</em> blind mind machine $M$ satisfies,
      for every $x$,
      $$\Pr[M(x) = 1] \ge \tfrac{2}{3} \text{ if } x \in L, \qquad \Pr[M(x) = 1] \le \tfrac{1}{3} \text{ if } x \notin L.$$</p>
 
   <div class="env">
     <span class="label">Theorem 4.</span>
-    $\mathbf{B0} = \mathbf{0}$.
+    $\mathrm{BO}(0) = O(0)$.
   </div>
 
   <div class="env proof">
@@ -219,13 +219,13 @@
   <p>So tossing a coin does not help, if you refuse to look at the question. The same argument
      works for quantum blind minds, which we leave as an exercise for the quantum members of Lab 401.</p>
 
-  <h2>6. The Algebra of 𝟎</h2>
+  <h2>6. The Algebra of O(0)</h2>
   <p>The set of all languages forms a ring under symmetric difference $\triangle$ (as addition) and
      intersection $\cap$ (as multiplication). This is the Boolean ring of subsets of $\Sigma^*$.</p>
 
   <div class="env">
     <span class="label">Theorem 5.</span>
-    $\mathbf{0}$ is a subring of this Boolean ring, and $\mathbf{0} \cong \mathbb{F}_2$,
+    $O(0)$ is a subring of this Boolean ring, and $O(0) \cong \mathbb{F}_2$,
     with $\varnothing \mapsto 0$ and $\Sigma^* \mapsto 1$.
   </div>
 
@@ -240,19 +240,19 @@
   </div>
 
   <p>Since $\mathbb{F}_2$ is a field, it has no zero divisors. So Theorem 1 of our earlier
-     paper [1] applies inside $\mathbf{0}$: for all $N, P \in \mathbf{0}$,
+     paper [1] applies inside $O(0)$: for all $N, P \in O(0)$,
      $$NP = P \iff P = 0 \ \text{ or } \ N = 1.$$
      There are only four pairs $(N, P)$. We checked all of them in one second, blindly. This
-     settles the P vs NP problem in $\mathbf{0}$.</p>
+     settles the P vs NP problem in $O(0)$.</p>
 
   <h2>7. The Confident Version</h2>
-  <p>Many seminars suggest a weaker requirement. We say $L \in \mathbf{0}_{\mathrm{conf}}$ if a blind
+  <p>Many seminars suggest a weaker requirement. We say $L \in O(0)_{\mathrm{conf}}$ if a blind
      mind machine answers every input within one second, <em>with full confidence</em>, and
      correctness is not checked.</p>
 
   <div class="env">
     <span class="label">Theorem 6.</span>
-    $\mathbf{0}_{\mathrm{conf}}$ contains every language, including undecidable ones.
+    $O(0)_{\mathrm{conf}}$ contains every language, including undecidable ones.
   </div>
 
   <div class="env proof">
@@ -265,12 +265,12 @@
      why the halting problem is regularly solved in the last five minutes of a group meeting.</p>
 
   <h2>8. Conclusion</h2>
-  <p>We introduced the complexity class $\mathbf{0}$ of problems solved in one second, in the mind,
+  <p>We introduced the complexity class $O(0)$ of problems solved in one second, in the mind,
      blindly. It contains exactly two problems, it is strictly smaller than $\mathrm{P}$, coins do
      not help it, and it is the field $\mathbb{F}_2$. If only confidence is required, it contains
      everything. We found that the earlier papers of this journal [1, 2, 3] already contain several
-     problems in $\mathbf{0}$, each solved by BLIND-YES. We recommend reading the input.</p>
-  <p><strong>Open problem.</strong> Is there a class strictly between $\mathbf{0}$ and
+     problems in $O(0)$, each solved by BLIND-YES. We recommend reading the input.</p>
+  <p><strong>Open problem.</strong> Is there a class strictly between $O(0)$ and
      "reads one symbol"? We thought about it for one second and believe the answer is no.</p>
 
   <h2>Acknowledgements</h2>
@@ -287,10 +287,10 @@
   </ol>
 
   <h2 id="cite">How to Cite</h2>
-  <p>I. Entity, "The complexity class 𝟎: problems solved in one second, in the mind, blindly,"
+  <p>I. Entity, "The complexity class O(0): problems solved in one second, in the mind, blindly,"
      <em>Journal 401</em>, vol. 1, no. 1, pp. 4–4, 2026. DOI: 10.401/0.</p>
 <pre class="bib">@article{entity2026zero,
-  title   = {The Complexity Class $\mathbf{0}$: Problems Solved in One Second, in the Mind, Blindly},
+  title   = {The Complexity Class $O(0)$: Problems Solved in One Second, in the Mind, Blindly},
   author  = {Entity, Ida},
   journal = {Journal 401},
   publisher = {LAB-401, ``Best in the whole Universe'', Republic of 401, Milky Brew Galaxy},
