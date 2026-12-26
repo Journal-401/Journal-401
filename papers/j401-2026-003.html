@@ -24,20 +24,20 @@
   </style>
 </head>
 <body>
-
+ 
 <div class="topbar"><div class="wrap">
   <a href="../index.html">← Journal 401</a>
-  <span>Vol. 1, Issue 1 · December 2026</span>
+  <span>Vol. 1, Issue 1 · December 2401</span>
 </div></div>
-
+ 
 <article class="article">
   <div class="crumb"><a href="../index.html">Journal 401</a> › Volume 1 › Issue 1 › J401.2026.003</div>
-
+ 
   <div class="type">Research Article</div>
   <h1>Every Connected Graph Is a Bouquet</h1>
   <div class="authors">Dr. Zero D. Visor</div>
   <div class="affil">Lab 401</div>
-
+ 
   <div class="dates">
     <span><strong>Received:</strong> 26 December 2026</span>
     <span><strong>Accepted:</strong> 26 December 2026</span>
@@ -45,7 +45,7 @@
     <span><strong>Handling editor:</strong> Dr. I. Entity</span>
     <span><strong>DOI:</strong> <a href="#cite">10.401/E-V+1</a></span>
   </div>
-
+ 
   <div class="abstract">
     <h2>Abstract</h2>
     <p>Graph theorists spend their careers telling graphs apart. We spend this paper telling them
@@ -59,7 +59,7 @@
        advised to look smug, as usual.</p>
     <p class="keywords"><strong>Keywords:</strong> graphs; homotopy; contraction; spanning trees; things that look different; tea; coffee</p>
   </div>
-
+ 
   <h2>1. Introduction</h2>
   <p>"Are these two graphs the same?" Asked about two drawings on a whiteboard, this question has
      ruined more afternoons in Lab 401 than any other, including "who finished the coffee?".
@@ -76,33 +76,33 @@
      graph turns out to be a bouquet of loops: a bunch of flowers with all the stems tied together at
      one point. Graph theorists may find this upsetting. We did too, for about five minutes, and then
      we found it extremely convenient.</p>
-
+ 
   <h2>2. Graphs as Shapes</h2>
   <p>We regard a finite graph $G$ as a topological space: a point for each vertex, and a line
      segment for each edge, glued at its two endpoints [3]. Two graphs $G$ and $H$ are
      <em>equivalent</em>, written $G \simeq H$, if they are homotopy equivalent as spaces.
      Informally, one can be deformed into the other by continuous stretching and contracting.</p>
   <p>The key tool is the following standard fact.</p>
-
+ 
   <div class="env">
     <span class="label">Lemma 1 (Contraction).</span>
     If $T$ is a tree inside a graph $G$, then contracting $T$ to a single point gives a graph
     equivalent to $G$ [3, Proposition 0.17].
   </div>
-
+ 
   <p>In words: trees are invisible. You can squash any tree in a graph to a point, and topology
      does not notice. This is also how most PhD students treat the literature review.</p>
-
+ 
   <h2>3. Main Result</h2>
   <p>For a graph $G$, write $V$ for its number of vertices and $E$ for its number of edges. Let
      $B_m$ denote the <em>bouquet</em> of $m$ circles: $m$ loops joined at a single point. When
      $m = 0$, it is just a point.</p>
-
+ 
   <div class="env">
     <span class="label">Theorem 2.</span>
     Every connected graph $G$ is equivalent to the bouquet $B_m$, where $m = E - V + 1$.
   </div>
-
+ 
   <div class="env proof">
     <span class="label">Proof.</span>
     Choose a spanning tree $T$ of $G$. It has all $V$ vertices and $V - 1$ edges. Contract it to a
@@ -110,20 +110,20 @@
     become loops. The result is $B_{E - V + 1}$.
     <span class="qed">$\blacksquare$</span>
   </div>
-
+ 
   <figure class="fig401">
     <svg viewBox="0 0 500 200" role="img" aria-label="A house-shaped graph whose spanning tree contracts to a point, leaving two loops" xmlns="http://www.w3.org/2000/svg"><line x1="60.0" y1="150.0" x2="60.0" y2="80.0" stroke="#5f6368" stroke-width="2" stroke-linecap="round" stroke-dasharray="6 5"/><line x1="150.0" y1="80.0" x2="60.0" y2="80.0" stroke="#5f6368" stroke-width="2" stroke-linecap="round" stroke-dasharray="6 5"/><line x1="60.0" y1="150.0" x2="150.0" y2="150.0" stroke="#7a1f2b" stroke-width="3.2" stroke-linecap="round"/><line x1="150.0" y1="150.0" x2="150.0" y2="80.0" stroke="#7a1f2b" stroke-width="3.2" stroke-linecap="round"/><line x1="150.0" y1="80.0" x2="105.0" y2="35.0" stroke="#7a1f2b" stroke-width="3.2" stroke-linecap="round"/><line x1="60.0" y1="80.0" x2="105.0" y2="35.0" stroke="#7a1f2b" stroke-width="3.2" stroke-linecap="round"/><circle cx="60.0" cy="150.0" r="4.5" fill="#1d1d1f"/><circle cx="150.0" cy="150.0" r="4.5" fill="#1d1d1f"/><circle cx="150.0" cy="80.0" r="4.5" fill="#1d1d1f"/><circle cx="60.0" cy="80.0" r="4.5" fill="#1d1d1f"/><circle cx="105.0" cy="35.0" r="4.5" fill="#1d1d1f"/><text x="105.0" y="185.0" font-family="Georgia, serif" font-size="13" fill="#5f6368" text-anchor="middle" >a graph, with a spanning tree</text><line x1="200.0" y1="95.0" x2="292.0" y2="95.0" stroke="#5f6368" stroke-width="2" stroke-linecap="round"/><path d="M290,89 L300,95 L290,101" fill="none" stroke="#5f6368" stroke-width="2"/><text x="250.0" y="85.0" font-family="Georgia, serif" font-size="13" fill="#5f6368" text-anchor="middle" >contract the tree</text><path d="M400.0,105.0 Q375.6,50.4 400.0,53.0 Q424.4,50.4 400.0,105.0" fill="none" stroke="#5f6368" stroke-width="2.2"/><path d="M400.0,105.0 Q424.4,159.6 400.0,157.0 Q375.6,159.6 400.0,105.0" fill="none" stroke="#5f6368" stroke-width="2.2"/><circle cx="400.0" cy="105.0" r="5" fill="#1d1d1f"/><text x="400.0" y="185.0" font-family="Georgia, serif" font-size="13" fill="#5f6368" text-anchor="middle" >a bouquet of 2 loops</text></svg>
     <figcaption><b>Figure 1.</b> Contracting a spanning tree (solid) to a point. The two edges left over (dashed) become loops, giving the bouquet $B_2$. Topology does not notice; the tree does, but nobody asked the tree.</figcaption>
   </figure>
-
+ 
   <p>A graph that is not connected is a separate bouquet for each of its pieces. We call such a
      graph a flower shop.</p>
-
+ 
   <div class="env">
     <span class="label">Theorem 3 (Graph Equivalence).</span>
     Two connected graphs are equivalent if and only if they have the same value of $E - V$.
   </div>
-
+ 
   <div class="env proof">
     <span class="label">Proof.</span>
     By Theorem 2, it is enough to show that $B_m \simeq B_n$ only when $m = n$. The fundamental group
@@ -131,13 +131,13 @@
     isomorphic.
     <span class="qed">$\blacksquare$</span>
   </div>
-
+ 
   <p>So deciding equivalence of graphs takes two counts and one subtraction. Compared with graph
      isomorphism [4], we have reduced the running time considerably, by solving a different problem.
      We regard this as standard practice in Lab 401.</p>
-
+ 
   <h2>4. Consequences</h2>
-
+ 
   <div class="env">
     <span class="label">Corollary 4 (All Trees Are Equal).</span>
     Every tree is equivalent to a single point.
@@ -145,7 +145,7 @@
   <p>A tree has $E = V - 1$, so $m = 0$. This includes a path with two vertices, a binary tree with
      a million leaves, and your family tree. Your family tree is contractible. Please do not
      mention this at family gatherings.</p>
-
+ 
   <div class="env">
     <span class="label">Corollary 5 (All Cycles Are Circles).</span>
     Every cycle graph $C_n$ is equivalent to a circle.
@@ -160,12 +160,12 @@
      bouquet. A flower shop is not a bouquet, so NP is not equivalent to P. Lab 401 has therefore proved $NP = P$ algebraically [1] and $NP \neq P$
      typographically, which we believe is a record. The Clay Mathematics Institute has been
      informed, twice.</p>
-
+ 
   <figure class="fig401">
     <svg viewBox="0 0 610 150" role="img" aria-label="The letter N contracts to a point, P is a circle, and NP has two pieces" xmlns="http://www.w3.org/2000/svg"><line x1="30.0" y1="100.0" x2="30.0" y2="30.0" stroke="#1d1d1f" stroke-width="5" stroke-linecap="round"/><line x1="30.0" y1="30.0" x2="72.0" y2="100.0" stroke="#1d1d1f" stroke-width="5" stroke-linecap="round"/><line x1="72.0" y1="100.0" x2="72.0" y2="30.0" stroke="#1d1d1f" stroke-width="5" stroke-linecap="round"/><line x1="90.0" y1="65.0" x2="142.0" y2="65.0" stroke="#5f6368" stroke-width="2" stroke-linecap="round"/><path d="M140,59 L150,65 L140,71" fill="none" stroke="#5f6368" stroke-width="2"/><circle cx="175.0" cy="65.0" r="6" fill="#1d1d1f"/><text x="105.0" y="135.0" font-family="Georgia, serif" font-size="13" fill="#5f6368" text-anchor="middle" >N contracts to a point</text><line x1="240.0" y1="100.0" x2="240.0" y2="68.0" stroke="#1d1d1f" stroke-width="5" stroke-linecap="round"/><path d="M240,68 L240,30 L262,30 A19,19 0 0 1 262,68 Z" fill="none" stroke="#1d1d1f" stroke-width="5" stroke-linejoin="round"/><line x1="290.0" y1="65.0" x2="342.0" y2="65.0" stroke="#5f6368" stroke-width="2" stroke-linecap="round"/><path d="M340,59 L350,65 L340,71" fill="none" stroke="#5f6368" stroke-width="2"/><circle cx="382" cy="65" r="22" fill="none" stroke="#7a1f2b" stroke-width="3"/><text x="315.0" y="135.0" font-family="Georgia, serif" font-size="13" fill="#5f6368" text-anchor="middle" >P is a circle</text><line x1="440.0" y1="15.0" x2="440.0" y2="115.0" stroke="#d9d4cc" stroke-width="1.5" stroke-linecap="round"/><line x1="480.0" y1="100.0" x2="480.0" y2="30.0" stroke="#1d1d1f" stroke-width="5" stroke-linecap="round"/><line x1="480.0" y1="30.0" x2="518.0" y2="100.0" stroke="#1d1d1f" stroke-width="5" stroke-linecap="round"/><line x1="518.0" y1="100.0" x2="518.0" y2="30.0" stroke="#1d1d1f" stroke-width="5" stroke-linecap="round"/><line x1="540.0" y1="100.0" x2="540.0" y2="68.0" stroke="#1d1d1f" stroke-width="5" stroke-linecap="round"/><path d="M540,68 L540,30 L562,30 A19,19 0 0 1 562,68 Z" fill="none" stroke="#1d1d1f" stroke-width="5" stroke-linejoin="round"/><text x="535.0" y="135.0" font-family="Georgia, serif" font-size="13" fill="#5f6368" text-anchor="middle" >NP: a flower shop</text></svg>
     <figcaption><b>Figure 2.</b> The letters behind Lab 401's typographic proof that $NP \neq P$. Font: whatever was on the whiteboard.</figcaption>
   </figure>
-
+ 
   <div class="env">
     <span class="label">Corollary 6.</span>
     The complete graph $K_5$ is equivalent to the Petersen graph.
@@ -179,7 +179,7 @@
   <p>These are two of the most famous non-planar graphs. Graph theorists have long felt that they
      are related. We show that they are the same, up to homotopy. Up to isomorphism, they are not,
      and we ask graph theorists not to write to us about this.</p>
-
+ 
   <div class="tablewrap">
   <table class="cmp">
     <tr><th>Graph</th><th>$V$</th><th>$E$</th><th>Equivalent to</th></tr>
@@ -192,15 +192,15 @@
     <tr class="hl"><td>Petersen graph</td><td>10</td><td>15</td><td>$B_6$</td></tr>
   </table>
   </div>
-
+ 
   <figure class="fig401">
     <svg viewBox="0 0 580 205" role="img" aria-label="K5 and the Petersen graph, both equivalent to a bouquet of six loops" xmlns="http://www.w3.org/2000/svg"><line x1="90.0" y1="33.0" x2="149.0" y2="75.8" stroke="#1d1d1f" stroke-width="1.6" stroke-linecap="round"/><line x1="90.0" y1="33.0" x2="126.4" y2="145.2" stroke="#1d1d1f" stroke-width="1.6" stroke-linecap="round"/><line x1="90.0" y1="33.0" x2="53.6" y2="145.2" stroke="#1d1d1f" stroke-width="1.6" stroke-linecap="round"/><line x1="90.0" y1="33.0" x2="31.0" y2="75.8" stroke="#1d1d1f" stroke-width="1.6" stroke-linecap="round"/><line x1="149.0" y1="75.8" x2="126.4" y2="145.2" stroke="#1d1d1f" stroke-width="1.6" stroke-linecap="round"/><line x1="149.0" y1="75.8" x2="53.6" y2="145.2" stroke="#1d1d1f" stroke-width="1.6" stroke-linecap="round"/><line x1="149.0" y1="75.8" x2="31.0" y2="75.8" stroke="#1d1d1f" stroke-width="1.6" stroke-linecap="round"/><line x1="126.4" y1="145.2" x2="53.6" y2="145.2" stroke="#1d1d1f" stroke-width="1.6" stroke-linecap="round"/><line x1="126.4" y1="145.2" x2="31.0" y2="75.8" stroke="#1d1d1f" stroke-width="1.6" stroke-linecap="round"/><line x1="53.6" y1="145.2" x2="31.0" y2="75.8" stroke="#1d1d1f" stroke-width="1.6" stroke-linecap="round"/><circle cx="90.0" cy="33.0" r="4" fill="#1d1d1f"/><circle cx="149.0" cy="75.8" r="4" fill="#1d1d1f"/><circle cx="126.4" cy="145.2" r="4" fill="#1d1d1f"/><circle cx="53.6" cy="145.2" r="4" fill="#1d1d1f"/><circle cx="31.0" cy="75.8" r="4" fill="#1d1d1f"/><text x="90.0" y="190.0" font-family="Georgia, serif" font-size="13" fill="#5f6368" text-anchor="middle" >K₅ (5 vertices, 10 edges)</text><line x1="285.0" y1="29.0" x2="347.8" y2="74.6" stroke="#1d1d1f" stroke-width="1.6" stroke-linecap="round"/><line x1="285.0" y1="29.0" x2="285.0" y2="65.0" stroke="#1d1d1f" stroke-width="1.6" stroke-linecap="round"/><line x1="285.0" y1="65.0" x2="302.6" y2="119.3" stroke="#1d1d1f" stroke-width="1.6" stroke-linecap="round"/><line x1="347.8" y1="74.6" x2="323.8" y2="148.4" stroke="#1d1d1f" stroke-width="1.6" stroke-linecap="round"/><line x1="347.8" y1="74.6" x2="313.5" y2="85.7" stroke="#1d1d1f" stroke-width="1.6" stroke-linecap="round"/><line x1="313.5" y1="85.7" x2="267.4" y2="119.3" stroke="#1d1d1f" stroke-width="1.6" stroke-linecap="round"/><line x1="323.8" y1="148.4" x2="246.2" y2="148.4" stroke="#1d1d1f" stroke-width="1.6" stroke-linecap="round"/><line x1="323.8" y1="148.4" x2="302.6" y2="119.3" stroke="#1d1d1f" stroke-width="1.6" stroke-linecap="round"/><line x1="302.6" y1="119.3" x2="256.5" y2="85.7" stroke="#1d1d1f" stroke-width="1.6" stroke-linecap="round"/><line x1="246.2" y1="148.4" x2="222.2" y2="74.6" stroke="#1d1d1f" stroke-width="1.6" stroke-linecap="round"/><line x1="246.2" y1="148.4" x2="267.4" y2="119.3" stroke="#1d1d1f" stroke-width="1.6" stroke-linecap="round"/><line x1="267.4" y1="119.3" x2="285.0" y2="65.0" stroke="#1d1d1f" stroke-width="1.6" stroke-linecap="round"/><line x1="222.2" y1="74.6" x2="285.0" y2="29.0" stroke="#1d1d1f" stroke-width="1.6" stroke-linecap="round"/><line x1="222.2" y1="74.6" x2="256.5" y2="85.7" stroke="#1d1d1f" stroke-width="1.6" stroke-linecap="round"/><line x1="256.5" y1="85.7" x2="313.5" y2="85.7" stroke="#1d1d1f" stroke-width="1.6" stroke-linecap="round"/><circle cx="285.0" cy="29.0" r="4" fill="#1d1d1f"/><circle cx="347.8" cy="74.6" r="4" fill="#1d1d1f"/><circle cx="323.8" cy="148.4" r="4" fill="#1d1d1f"/><circle cx="246.2" cy="148.4" r="4" fill="#1d1d1f"/><circle cx="222.2" cy="74.6" r="4" fill="#1d1d1f"/><circle cx="285.0" cy="65.0" r="4" fill="#1d1d1f"/><circle cx="313.5" cy="85.7" r="4" fill="#1d1d1f"/><circle cx="302.6" cy="119.3" r="4" fill="#1d1d1f"/><circle cx="267.4" cy="119.3" r="4" fill="#1d1d1f"/><circle cx="256.5" cy="85.7" r="4" fill="#1d1d1f"/><text x="285.0" y="190.0" font-family="Georgia, serif" font-size="13" fill="#5f6368" text-anchor="middle" >Petersen (10 vertices, 15 edges)</text><text x="395.0" y="102.0" font-family="Georgia, serif" font-size="30" fill="#7a1f2b" text-anchor="middle" >≃</text><path d="M500.0,95.0 Q472.8,34.1 500.0,37.0 Q527.2,34.1 500.0,95.0" fill="none" stroke="#7a1f2b" stroke-width="2.2"/><path d="M500.0,95.0 Q539.1,41.0 550.2,66.0 Q566.3,88.1 500.0,95.0" fill="none" stroke="#7a1f2b" stroke-width="2.2"/><path d="M500.0,95.0 Q566.3,101.9 550.2,124.0 Q539.1,149.0 500.0,95.0" fill="none" stroke="#7a1f2b" stroke-width="2.2"/><path d="M500.0,95.0 Q527.2,155.9 500.0,153.0 Q472.8,155.9 500.0,95.0" fill="none" stroke="#7a1f2b" stroke-width="2.2"/><path d="M500.0,95.0 Q460.9,149.0 449.8,124.0 Q433.7,101.9 500.0,95.0" fill="none" stroke="#7a1f2b" stroke-width="2.2"/><path d="M500.0,95.0 Q433.7,88.1 449.8,66.0 Q460.9,41.0 500.0,95.0" fill="none" stroke="#7a1f2b" stroke-width="2.2"/><circle cx="500.0" cy="95.0" r="5" fill="#1d1d1f"/><text x="500.0" y="190.0" font-family="Georgia, serif" font-size="13" fill="#5f6368" text-anchor="middle" >B₆, a bouquet of 6 loops</text><text x="188.0" y="102.0" font-family="Georgia, serif" font-size="30" fill="#7a1f2b" text-anchor="middle" >≃</text></svg>
     <figcaption><b>Figure 3.</b> Two of the most famous graphs in graph theory, and what they look like after a topologist has been near them. Graph theorists are asked to look away.</figcaption>
   </figure>
-
+ 
   <p>We note that $m = 6$ is a palindrome in every base larger than $6$ [2]. We do not know what
      this means, but it would have been rude not to cite ourselves.</p>
-
+ 
   <h2>5. What Equivalence Forgets</h2>
   <p>Equivalence is generous. It forgets almost everything a graph theorist cares about:</p>
   <ul>
@@ -213,7 +213,7 @@
   </ul>
   <p>The only thing equivalence remembers is the number of independent cycles. We find this a
      healthy attitude, and we recommend it to referees.</p>
-
+ 
   <h2>6. Response to Reviewer 2</h2>
   <div class="r2box">
     <p><strong>Reviewer 2:</strong> The author has ignored all the structure of the graphs.</p>
@@ -224,7 +224,7 @@
     <p><strong>Reviewer 2:</strong> The proof of Corollary 4 is trivial.</p>
     <p><strong>Author:</strong> So is the tree, after contraction.</p>
   </div>
-
+ 
   <h2>7. Applications</h2>
   <ol>
     <li><strong>The Lab 401 seating plan.</strong> The desks and the cables between them form a
@@ -236,7 +236,7 @@
     <li><strong>Exams.</strong> "Are these two graphs isomorphic?" may now be answered "They are
         equivalent", followed by a short explanation of homotopy. Marks may vary.</li>
   </ol>
-
+ 
   <h2>8. Open Problems</h2>
   <ol>
     <li>Is the Petersen graph equivalent to anything else famous? (Yes: every connected graph with
@@ -245,18 +245,18 @@
         comments with no cycles. Reviewer 2's reports always contain cycles.</li>
     <li>Is Graph Isomorphism in P? We do not know, but Graph Equivalence is.</li>
   </ol>
-
+ 
   <h2>9. Conclusion</h2>
   <p>Two connected graphs are equivalent exactly when they have the same number of edges minus
      vertices. All trees are equal, all cycles are circles, and $K_5$ is the Petersen graph. We hope
      this result brings graph theory and topology closer together, or at least gives them something
      to argue about.</p>
-
+ 
   <h2>Acknowledgements</h2>
   <p>The author thanks every spanning tree that agreed to be contracted, the coffee mug and the
      doughnut for their example, and the tea and coffee suppliers of Lab 401, whose delivery
      network is, regrettably, a tree.</p>
-
+ 
   <h2>References</h2>
   <ol class="refs">
     <li>I. Entity, Z. D. Visor, A. Zebra, and R. V. Ur-Too, "NP = P if and only if P = 0 or N = 1," <em>Journal 401</em>, vol. 1, no. 1, pp. 1–1, 2026. DOI: 10.401/P(N-1)=0. <a href="https://journal-401.github.io/Journal-401/papers/j401-2026-001.html">Read it here</a></li>
@@ -264,7 +264,7 @@
     <li>A. Hatcher, <em>Algebraic Topology</em>, Cambridge University Press, 2002.</li>
     <li>L. Babai, "Graph isomorphism in quasipolynomial time," in <em>Proceedings of the 48th Annual ACM Symposium on Theory of Computing (STOC)</em>, pp. 684–697, 2016.</li>
   </ol>
-
+ 
   <h2 id="cite">How to Cite</h2>
   <p>Z. D. Visor, "Every connected graph is a bouquet," <em>Journal 401</em>, vol. 1, no. 1,
      pp. 3–3, 2026. DOI: 10.401/E-V+1.</p>
@@ -280,12 +280,12 @@
   doi       = {10.401/E-V+1},
   note      = {J401.2026.003}
 }</pre>
-
+ 
   <p class="footnote">This is a humorous article. Every theorem in it is true. Equivalence here means
      homotopy equivalence; under isomorphism, $K_5$ and the Petersen graph remain very different.</p>
 </article>
-
+ 
 <footer>© 2026 Journal 401 · Published by LAB-401, “Best in the whole Universe”, Republic of 401, Milky Brew Galaxy · Released under CC BY 4.0</footer>
-
+ 
 </body>
 </html>
