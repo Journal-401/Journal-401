@@ -27,6 +27,8 @@ papers/j401-2026-001.html           Paper 1: "NP = P if and only if P = 0 or N =
 papers/j401-2026-002.html           Paper 2: "All Non-negative Integers Are Palindromes"
 papers/j401-2026-003.html           Paper 3: "Every Connected Graph Is a Bouquet"
 assets/style.css                    Shared style
+papers/j401-2026-004.html           Paper 4: "The Complexity Class 𝒪(0): Problems Solved in One Second, in the Mind, Blindly"
+papers/j401-2026-005.html           Paper 5: "Every Graph Is Planar"
 assets/config.js                    YOUR REPO NAME GOES HERE (one line)
 .github/ISSUE_TEMPLATE/             Submission form and referee report form
 .nojekyll                           Tells GitHub Pages to serve the files as they are
