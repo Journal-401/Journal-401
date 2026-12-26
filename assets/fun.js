@@ -56,6 +56,19 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }
 
+  // News ticker: keep the same reading speed however many headlines there are.
+  // The duration is worked out from the length of the line.
+  const track = document.querySelector(".ticker .track");
+  if (track) {
+    const SPEED = 50; // pixels per second; larger = faster, smaller = slower
+    const setDuration = () => {
+      track.style.animationDuration = Math.max(20, track.offsetWidth / SPEED) + "s";
+    };
+    setDuration();
+    window.addEventListener("load", setDuration);   // again once fonts have loaded
+    window.addEventListener("resize", setDuration);
+  }
+
   // Joke buttons
   document.querySelectorAll("[data-toast]").forEach(el =>
     el.addEventListener("click", e => { e.preventDefault(); toast(el.dataset.toast); }));
