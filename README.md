@@ -29,7 +29,7 @@ papers/j401-2026-003.html           Paper 3: "Every Connected Graph Is a Bouquet
 papers/j401-2026-004.html           Paper 4: "The Complexity Class 𝒪(0): Problems Solved in One Second, in the Mind, Blindly"
 papers/j401-2026-005.html           Paper 5: "Every Graph Is Planar"
 papers/j401-2026-006.html           Paper 6: "Division by Zero Is Possible"
-assets/style.css                    Shared style
+papers/j401-2026-007.html           Paper 7: "There Is No Prime Number"assets/style.css                    Shared style
 assets/config.js                    YOUR REPO NAME GOES HERE (one line)
 .github/ISSUE_TEMPLATE/             Submission form and referee report form
 .nojekyll                           Tells GitHub Pages to serve the files as they are
@@ -70,7 +70,7 @@ Note: submitters need a free GitHub account, and all submissions are public.
 
 ## 3. Publish an accepted paper
 
-1. Copy `papers/j401-2026-001.html` to a new file, for example `papers/j401-2026-007.html`.
+1. Copy `papers/j401-2026-001.html` to a new file, for example `papers/j401-2026-NNN.html`.
 2. Change the title, authors, dates, abstract and body. (Or link to the author's PDF instead.)
 3. On `index.html`, copy one `<article class="article-card">` block and point it to the new file.
 
