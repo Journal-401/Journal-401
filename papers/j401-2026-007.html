@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>There Is No Prime Number — Journal 401</title>
+  <link rel="stylesheet" href="../assets/style.css">
+  <script>
+    window.MathJax = { tex: { inlineMath: [['$','$'], ['\\(','\\)']] } };
+  </script>
+  <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+  <style>
+    .r2box { background: #fbf7ef; border-left: 4px solid #b8860b; padding: 0.8rem 1.1rem; margin: 1rem 0; }
+    .r2box p { margin: 0.4rem 0; }
+  </style>
+</head>
+<body>
+
+<div class="topbar"><div class="wrap">
+  <a href="../index.html">← Journal 401</a>
+  <span>Vol. 1, Issue 1 · December 2401</span>
+</div></div>
+
+<article class="article">
+  <div class="crumb"><a href="../index.html">Journal 401</a> › Volume 1 › Issue 1 › J401.2026.007</div>
+
+  <div class="type">Research Article</div>
+  <h1>There Is No Prime Number</h1>
+  <div class="authors">Dr. Zero D. Visor</div>
+  <div class="affil">Lab 401, Department of Counterexamples</div>
+
+  <div class="dates">
+    <span><strong>Received:</strong> 29 December 2026</span>
+    <span><strong>Accepted:</strong> 29 December 2026</span>
+    <span><strong>Published:</strong> 29 December 2026</span>
+    <span><strong>Handling editor:</strong> Dr. Zero D. Visor (also the author; under Definition 1, author and editor divide each other)</span>
+    <span><strong>DOI:</strong> <a href="#cite">10.401/7=2×3.5</a></span>
+  </div>
+
+  <div class="abstract">
+    <h2>Abstract</h2>
+    <p>Around 300 BCE, Euclid proved that there are infinitely many primes. Mathematicians have
+       believed him ever since, mostly out of politeness. We show that there are none. The usual
+       definition of a divisor contains a hidden prejudice: it allows a quotient only if the quotient is
+       a whole number. Once fractions are treated as equals, every integer divides every other, $7$ is
+       divisible by $2$, by $3$ and even by $401$, and no number is left with only trivial divisors.
+       This improves Euclid's count from infinity to zero, a reduction of infinity percent. As
+       corollaries, we disprove Goldbach's conjecture, settle the twin prime conjecture, and make RSA
+       encryption impossible. The cryptographers in Lab 401 have asked us to stop.</p>
+    <p class="keywords"><strong>Keywords:</strong> primes; divisors; fractions; equal rights; Euclid; disappointment; tea; coffee</p>
+  </div>
+
+  <h2>1. Introduction</h2>
+  <p>Prime numbers are the atoms of arithmetic. Every child learns the list, $2, 3, 5, 7, 11, \dots$,
+     and every number theorist spends a career trying to understand it. Entire fields, a famous
+     unsolved hypothesis and most of internet security rest on these numbers. It is therefore
+     slightly awkward to report that they do not exist.</p>
+  <p>The difficulty, as usual, is in the definition. Lab 401 has found that famous problems become
+     much easier once one reads the definitions carefully and then chooses the most convenient
+     reading. This is how we reduced P vs NP to one line [1], and how we turned every number into a
+     palindrome [2]. Our critics call this "changing the problem". We call it "reading the problem".
+     The Clay Mathematics Institute calls it "please stop emailing us".</p>
+  <p>The method has since been applied with growing confidence. We contracted every tree to a single
+     point [3]; in this paper we contract every prime to nothing, which improves on [3] by exactly one
+     point. We removed the crossings from every graph [5], the reading from every problem [4], and the
+     error message from division by zero [6]. Paper [5] predicted that Lab 401 would delete mathematics by
+     the end of Volume 1. With this paper, we are on schedule.</p>
+  <p>The author also has a professional interest. As Head of the Department of Counterexamples, he is
+     often asked for a counterexample to "every integer greater than $1$ can be factored". For years he
+     answered "$7$". After this paper he has no answer, and the department has lost another employee.</p>
+  <p>In this paper we read the definition of a divisor. It turns out to contain one small word that
+     nobody looks at: <em>integer</em>.</p>
+
+  <h2>2. Divisors, Without Prejudice</h2>
+  <p>At school, $d$ divides $n$ if $n = d \cdot q$ for some <em>integer</em> $q$. So $2$ divides $6$,
+     because $6 = 2 \cdot 3$, but $2$ does not divide $7$, because $7 = 2 \cdot 3.5$ and $3.5$ is not
+     allowed. We see no reason for this. $3.5$ is a perfectly respectable number. It has a decimal
+     point, it appears on price tags, and it has never harmed anyone.</p>
+
+  <div class="env">
+    <span class="label">Definition 1 (Divisor, Lab 401 version).</span>
+    An integer $d$ <em>divides</em> an integer $n$ if $n = d \cdot q$ for some rational number $q$.
+  </div>
+
+  <div class="env">
+    <span class="label">Definition 2 (Prime) [7].</span>
+    An integer $n &gt; 1$ is <em>prime</em> if its only positive divisors are $1$ and $n$.
+  </div>
+
+  <p>Definition 2 is the one from school, word for word. We changed nothing in it. We only stopped
+     discriminating in Definition 1.</p>
+
+  <h2>3. Main Results</h2>
+
+  <div class="env">
+    <span class="label">Theorem 3 (Everybody Divides Everybody).</span>
+    Every nonzero integer divides every integer.
+  </div>
+
+  <div class="env proof">
+    <span class="label">Proof.</span>
+    Let $d \neq 0$ and let $n$ be any integer. Take $q = n/d$. Then $q$ is rational and $n = d \cdot q$.
+    <span class="qed">$\blacksquare$</span>
+  </div>
+
+  <div class="env">
+    <span class="label">Example 4.</span>
+    $2$ divides $7$, with quotient $3.5$. $3$ divides $7$, with quotient $2.333\ldots$. And $401$ divides
+    $7$, with quotient $\tfrac{7}{401}$. School never told us that a number could be divided by something
+    larger than itself. School, it turns out, was keeping secrets.
+  </div>
+
+  <div class="env">
+    <span class="label">Theorem 5 (There Is No Prime Number).</span>
+    No integer is prime.
+  </div>
+
+  <div class="env proof">
+    <span class="label">Proof.</span>
+    Let $n &gt; 1$. Then $n + 1$ is a positive divisor of $n$ by Theorem 3, and it is neither $1$ nor
+    $n$. So $n$ has a divisor other than $1$ and $n$, and is not prime.
+    <span class="qed">$\blacksquare$</span>
+  </div>
+
+  <p>We used the divisor $n + 1$ on purpose: it is bigger than $n$, which makes it hard to argue with.
+     Readers who prefer smaller divisors may use $2$ (for $n \neq 2$) or $3$ (for $n = 2$).</p>
+
+  <div class="env">
+    <span class="label">Example 6.</span>
+    The largest known prime, $2^{136279841} - 1$, is divisible by $2$. It took a great deal of computing
+    time to find, and about one second to lose.
+  </div>
+
+  <p>The question "Is $n$ prime?" now has the answer "no" for every $n$. By [4], it therefore lies in the
+     class $\mathcal{O}(0)$ and is solved by the blind machine that always says no, without reading $n$.
+     Primality testing took until 2002 to be placed in $\mathrm{P}$. We have placed it in
+     $\mathcal{O}(0)$ in one afternoon. We apologise to $7$, which had been prime for a very long time
+     and had grown used to it.</p>
+
+  <p>For the algebraically minded: Definition 1 is exactly divisibility in the rational numbers, where
+     every nonzero number has an inverse. Algebraists call such numbers units, and a unit can never be
+     prime [7]. We discovered this after writing the paper, and decided it supports us.</p>
+
+  <p>Theorem 3 leaves out one number: $0$. Nothing times $0$ is $7$, so $0$ divides nothing but itself.
+     We find this unfair to $0$, and we fix it, using a value that our previous paper reached by
+     counting [6], and that computers already accept [9]: $\tfrac10 = \infty$.</p>
+
+  <div class="env">
+    <span class="label">Proposition 6½ (Zero and Infinity Are Units).</span>
+    $1 = 0 \times \infty$. Hence $0$ and $\infty$ are both units, each being the inverse of the other.
+  </div>
+
+  <div class="env proof">
+    <span class="label">Proof.</span>
+    Start from $\tfrac10 = \infty$ and multiply both sides by $0$.
+    <span class="qed">$\blacksquare$</span>
+  </div>
+
+  <p>The proposition is numbered $6\tfrac12$ because, after Section 2, fractions are welcome here. It
+     has two pleasant consequences. First, $0$ now divides every number: $7 = 0 \times (7\infty)$.
+     Second, the two loneliest numbers in mathematics, $0$ and $\infty$, turn out to be inverses of each
+     other, which explains why they have never been seen apart in a limit.</p>
+  <p>There is a further benefit to [6]. Its quantum computer reported $1 \div 0 = 17$. Seventeen was a
+     prime when the result came in, which looked suspicious. By Theorem 5 it no longer is, and the result
+     now looks perfectly ordinary.</p>
+
+  <h2>4. Consequences</h2>
+
+  <div class="env">
+    <span class="label">Corollary 7 (Euclid, improved).</span>
+    The number of primes is $0$.
+  </div>
+  <p>Euclid showed the number of primes is infinite [8]. We show it is zero. The two results differ by
+     infinity, which is within the usual tolerance of Lab 401.</p>
+
+  <div class="env">
+    <span class="label">Corollary 8 (Goldbach, disproved).</span>
+    No even number greater than $2$ is the sum of two primes.
+  </div>
+  <p>Goldbach's conjecture has been checked by computer for enormous numbers. We disprove it with no
+     computer at all, by removing the primes before the computer arrives.</p>
+
+  <div class="env">
+    <span class="label">Corollary 9 (Twin primes, settled).</span>
+    There are no twin primes, so there are certainly not infinitely many of them.
+  </div>
+
+  <div class="env">
+    <span class="label">Corollary 10 (A sad day for palindromes).</span>
+    The palindromic primes $2, 3, 5, 7, 11, 101, 131, \dots$ are no longer prime. By [2], each of them is
+    still a palindrome in a sufficiently large base, so each keeps exactly half of its title. Paper [2]
+    has offered them counselling.
+  </div>
+
+  <p>On the other hand, Theorem 1 of [1] holds in the rational numbers, which have no zero divisors. So
+     our solution of P vs NP survives this paper, even though every prime has left. We believe this
+     makes [1] the only Lab 401 result that is still standing.</p>
+
+  <h2>5. Applications</h2>
+  <ol>
+    <li><strong>Cryptography.</strong> RSA encryption multiplies two large primes. There are none, so
+        RSA cannot even start. Lab 401's cryptographers point out that this does not break RSA; it just
+        makes it unemployed. They have asked that this paper not be read aloud near their desks.</li>
+    <li><strong>Teaching.</strong> Divisibility tests are no longer needed. Is $n$ divisible by $d$? Yes.
+        Students have welcomed this. Teachers have asked who will mark the homework.</li>
+    <li><strong>Sharing.</strong> Seven samosas among two people is now an exact division. Lab 401
+        has stopped arguing about the last samosa and started arguing about the last half.</li>
+    <li><strong>Television.</strong> Prime time has been cancelled.</li>
+  </ol>
+
+  <h2>6. Response to Reviewer 2</h2>
+  <div class="r2box">
+    <p><strong>Reviewer 2:</strong> Everyone knows that $7$ is prime.</p>
+    <p><strong>Author:</strong> Everyone also knows that $7 = 2 \cdot 3.5$. We are simply the first to
+       take both facts seriously.</p>
+    <p><strong>Reviewer 2:</strong> A divisor must give an integer quotient.</p>
+    <p><strong>Author:</strong> We thank the referee for this example of discrimination against
+       fractions. We have reported it.</p>
+    <p><strong>Reviewer 2:</strong> In Proposition 6½, $0 \times \infty$ is undefined. Even a computer
+       returns NaN.</p>
+    <p><strong>Author:</strong> We asked the computer. It said "Not a Number", which we took as a
+       compliment: our result is more than a number.</p>
+    <p><strong>Reviewer 2:</strong> Please list the primes you have found, for completeness.</p>
+    <p><strong>Author:</strong> The list is complete.</p>
+  </div>
+
+  <h2>7. Open Problems</h2>
+  <ol>
+    <li>Are there infinitely many non-primes? (Yes, all of them. We list this problem because it is the
+        first one in number theory we could solve.)</li>
+    <li>Does $0$ divide anything other than $0$? (It used to be no, and zero was the only number with
+        standards. After Proposition 6½, it divides everything and has none.)</li>
+    <li>Is $1$ prime? It never was, and it is relieved that nobody else is either.</li>
+  </ol>
+
+  <h2>8. Conclusion</h2>
+  <p>There is no prime number. Every integer is divisible by every nonzero integer, including integers
+     bigger than itself, as soon as quotients are allowed to be fractions. The primes were never really
+     indivisible; they were only protected by a definition that refused to look at decimals. We hope
+     this result brings equal rights to fractions everywhere, and some peace to the last samosa.</p>
+
+  <h2>Acknowledgements</h2>
+  <p>The author thanks Euclid, whose result we have improved by infinity; the number $3.5$, for its
+     courage; $0$ and $\infty$, for finally getting together; and the tea and coffee suppliers of Lab 401, whose bills can now be divided by any number
+     of students and still never go away.</p>
+
+  <h2>References</h2>
+  <ol class="refs">
+    <li>I. Entity, "NP = P if and only if P = 0 or N = 1," <em>Journal 401</em>, vol. 1, no. 1, pp. 1–1, 2026. DOI: 10.401/P(N-1)=0. <a href="https://journal-401.github.io/Journal-401/papers/j401-2026-001.html">Read it here</a></li>
+    <li>Z. D. Visor, "All non-negative integers are palindromes," <em>Journal 401</em>, vol. 1, no. 1, pp. 2–2, 2026. DOI: 10.401/12321. <a href="https://journal-401.github.io/Journal-401/papers/j401-2026-002.html">Read it here</a></li>
+    <li>Z. D. Visor, "Every connected graph is a bouquet," <em>Journal 401</em>, vol. 1, no. 1, pp. 3–3, 2026. DOI: 10.401/E-V+1. <a href="https://journal-401.github.io/Journal-401/papers/j401-2026-003.html">Read it here</a></li>
+    <li>I. Entity, "The complexity class $\mathcal{O}(0)$: problems solved in one second, in the mind, blindly," <em>Journal 401</em>, vol. 1, no. 1, pp. 4–4, 2026. DOI: 10.401/0. <a href="https://journal-401.github.io/Journal-401/papers/j401-2026-004.html">Read it here</a></li>
+    <li>Z. D. Visor, "Every graph is planar," <em>Journal 401</em>, vol. 1, no. 1, pp. 5–5, 2026. DOI: 10.401/K5-on-a-mug. <a href="https://journal-401.github.io/Journal-401/papers/j401-2026-005.html">Read it here</a></li>
+    <li>Z. D. Visor, "Division by zero is possible," <em>Journal 401</em>, vol. 1, no. 1, pp. 6–∞, 2026. DOI: 10.401/still-running. <a href="https://journal-401.github.io/Journal-401/papers/j401-2026-006.html">Read it here</a></li>
+    <li>D. S. Dummit and R. M. Foote, <em>Abstract Algebra</em>, 3rd ed., Wiley, 2004.</li>
+    <li>Euclid, <em>Elements</em>, Book IX, Proposition 20, c. 300 BCE.</li>
+    <li><em>IEEE Standard for Floating-Point Arithmetic</em>, IEEE Std 754-2019, 2019.</li>
+  </ol>
+
+  <h2 id="cite">How to Cite</h2>
+  <p>Z. D. Visor, "There is no prime number," <em>Journal 401</em>, vol. 1, no. 1, pp. 7–7, 2026.
+     DOI: 10.401/7=2×3.5.</p>
+<pre class="bib">@article{visor2026noprimes,
+  title     = {There Is No Prime Number},
+  author    = {Visor, Zero D.},
+  journal   = {Journal 401},
+  publisher = {LAB-401, ``Best in the whole Universe'', Republic of 401, Milky Brew Galaxy},
+  volume    = {1},
+  number    = {1},
+  pages     = {7--7},
+  year      = {2026},
+  doi       = {10.401/7=2x3.5},
+  note      = {J401.2026.007}
+}</pre>
+
+  <p class="footnote">This is a humorous article. Every theorem in it is true under Definition 1, except
+     Proposition 6½: one may set $1/0 = \infty$, but $0 \times \infty$ is undefined, exactly as Reviewer 2
+     says. Under the usual definition, a divisor must give an integer quotient, there are infinitely many
+     primes, exactly as Euclid said, and your bank's encryption is fine.</p>
+</article>
+
+<footer>© 2026 Journal 401 · Published by LAB-401, “Best in the whole Universe”, Republic of 401, Milky Brew Galaxy · Released under CC BY 4.0</footer>
+
+</body>
+</html>
