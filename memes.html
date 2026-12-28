@@ -11,6 +11,20 @@
     /* Masonry layout: each box is as tall as its content, and boxes pack into columns. */
     .meme-grid { display: block; columns: 3 290px; column-gap: 1.4rem; }
     .meme { break-inside: avoid; margin: 0 0 1.4rem; }
+    /* Photo memes */
+    .photo-memes { padding: 2rem 1.25rem 0; }
+    .photo-memes .intro { margin: 0 0 1.2rem; color: var(--muted); font-style: italic; }
+    .photo-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 1.4rem; }
+    .photo { margin: 0; }
+    .pic { display: block; position: relative; container-type: inline-size; }
+    .pic img { display: block; width: 100%; height: auto; }
+    .pic span { position: absolute; left: 3%; right: 3%; text-align: center; text-transform: uppercase; line-height: 1.1;
+      font-family: Impact, "Anton", "Arial Narrow Bold", "Arial Black", sans-serif; font-size: 1.4rem; font-size: 7cqw; color: #fff;
+      -webkit-text-stroke: 0.16em #111; paint-order: stroke fill; }
+    .pic .top { top: 3%; } .pic .bottom { bottom: 3%; }
+    .figures-head { padding: 2.4rem 1.25rem 0; }
+    .figures-head h2 { margin: 0; }
+    main.meme-grid { padding-top: 1.2rem; }
   </style>
 </head>
 <body>
@@ -23,9 +37,61 @@
 <header class="masthead"><div class="wrap">
   <div class="logo">LAB 401</div>
   <h1>Supplementary Material</h1>
-  <p class="tagline">Figures S1–S12. The real reason anyone reads this journal.</p>
+  <p class="tagline">Photos P1–P6 and Figures S1–S12. The real reason anyone reads this journal.</p>
 </div></header>
  
+<section class="wrap photo-memes" id="photos">
+  <h2 class="section">Photo Memes</h2>
+  <p class="intro">Photographic evidence from Lab 401. Click P1–P3 to see them bigger.</p>
+  <div class="photo-grid">
+    <!-- To add a photo: put the picture in the "photos" folder, copy one <figure> block, and change the file name and the text. -->
+    <figure class="meme photo">
+      <h3>Photo P1 · Christmas Wish</h3>
+      <a class="pic" href="photos/santa.jpg"><img src="photos/santa.jpg" alt="Santa asks a PhD student what he wants for Christmas. The student answers: funding, or just sign as Reviewer 2 and be honest for once." width="864" height="1152"></a>
+      <figcaption class="fig">Fig. P1. Santa asked for a minor revision.</figcaption>
+    </figure>
+    <figure class="meme photo">
+      <h3>Photo P2 · Submission Timeline</h3>
+      <a class="pic" href="photos/ship.jpg"><img src="photos/ship.jpg" alt="Two pictures of a ship. Before submission it sails: so hopeful. After reviewer comments it sinks: send help." width="1270" height="1270"></a>
+      <figcaption class="fig">Fig. P2. The iceberg was Reviewer 2.</figcaption>
+    </figure>
+    <figure class="meme photo">
+      <h3>Photo P3 · Version Control</h3>
+      <a class="pic" href="photos/final-draft.jpg"><img src="photos/final-draft.jpg" alt="An email to a supervisor with the final final final FINAL draft attached as Final_Draft_v4_FINAL.pdf" width="1254" height="1254"></a>
+      <figcaption class="fig">Fig. P3. Version 5 was sent ten minutes later.</figcaption>
+    </figure>
+    <figure class="meme photo">
+      <h3>Photo P4 · Peer Review</h3>
+      <div class="pic">
+        <img src="photos/reviewer-2.svg" alt="A single sheet of paper next to a tall stack of reviewer comments with a red pencil on top" width="640" height="480">
+        <span class="top">My paper: 1 page</span>
+        <span class="bottom">Reviewer 2: 20 pages</span>
+      </div>
+      <figcaption class="fig">Fig. P4. Main comment: “The paper is too short.”</figcaption>
+    </figure>
+    <figure class="meme photo">
+      <h3>Photo P5 · Author Contributions</h3>
+      <div class="pic">
+        <img src="photos/cat-coauthor.svg" alt="An orange cat with glasses sitting on a keyboard beside a screen full of random letters" width="640" height="480">
+        <span class="top">“Who wrote Section 3?”</span>
+        <span class="bottom">Corresponding author</span>
+      </div>
+      <figcaption class="fig">Fig. P5. Reviewer 2 found Section 3 the clearest part.</figcaption>
+    </figure>
+    <figure class="meme photo">
+      <h3>Photo P6 · The Motto</h3>
+      <div class="pic">
+        <img src="photos/front-wheel.svg" alt="A red car on a road with its front and back wheels labelled" width="640" height="480">
+        <span class="top">Front wheel goes there</span>
+        <span class="bottom">Back wheel besically follows</span>
+      </div>
+      <figcaption class="fig">Fig. P6. Experimental proof of the motto of the journal.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<div class="wrap figures-head"><h2 class="section">Figures S1–S12</h2></div>
+
 <main class="wrap meme-grid">
  
   <div class="meme two-panel">
