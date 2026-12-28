@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Division by Zero Is Possible — Journal 401</title>
+  <link rel="stylesheet" href="../assets/style.css">
+  <script>
+    window.MathJax = { tex: { inlineMath: [['$','$'], ['\\(','\\)']] } };
+  </script>
+  <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+  <style>
+    .r2box { background: #fbf7ef; border-left: 4px solid #b8860b; padding: 0.8rem 1.1rem; margin: 1rem 0; }
+    .r2box p { margin: 0.4rem 0; }
+    .fig401 { margin: 1.6rem 0; text-align: center; }
+    .fig401 svg { width: 100%; height: auto; max-width: 600px; }
+    .fig401 figcaption { font-size: 0.88rem; color: var(--muted); margin-top: 0.4rem; text-align: left; }
+    .fig401 figcaption b { color: var(--ink); }
+  </style>
+</head>
+<body>
+
+<div class="topbar"><div class="wrap">
+  <a href="../index.html">← Journal 401</a>
+  <span>Vol. 1, Issue 1 · December 2401</span>
+</div></div>
+
+<article class="article">
+  <div class="crumb"><a href="../index.html">Journal 401</a> › Volume 1 › Issue 1 › J401.2026.006</div>
+
+  <div class="type">Research Article</div>
+  <h1>Division by Zero Is Possible</h1>
+  <div class="authors">Dr. Zero D. Visor</div>
+  <div class="affil">Lab 401, Department of Counterexamples</div>
+
+  <div class="dates">
+    <span><strong>Received:</strong> 27 December 2026</span>
+    <span><strong>Accepted:</strong> 28 December 2026 (after quantum noise stopped the review)</span>
+    <span><strong>Published:</strong> 28 December 2026</span>
+    <span><strong>Handling editor:</strong> Dr. Zero D. Visor (also the author; decision: 401104, or 17)</span>
+    <span><strong>DOI:</strong> <a href="#cite">10.401/still-running</a></span>
+  </div>
+
+  <div class="abstract">
+    <h2>Abstract</h2>
+    <p>Every calculator in the world refuses to divide by zero. We find this lazy. Division, as every
+       child learns it, is repeated subtraction: take away the divisor, count, and repeat. We show that
+       this method accepts a divisor of zero without complaint, and starts working immediately. It does
+       not stop, but nobody said it had to. The quotient grows by one at every step and heads, with great
+       determination, towards $\infty$, which is exactly the answer computers give when they are in a
+       good mood. Lab 401 began computing $1 \div 0$ on a quantum computer on 27 December 2026. We prove that the computation will never finish,
+       and then report that it finished anyway, because of quantum noise. The answer it gave is a palindrome.</p>
+    <p class="keywords"><strong>Keywords:</strong> division by zero; repeated subtraction; non-termination; quantum computing; QRNG; patience; infinity; tea; coffee</p>
+  </div>
+
+  <h2>1. Introduction</h2>
+  <p>"You cannot divide by zero" is the first thing a calculator learns to say, and the only thing it says
+     with real feeling. Teachers say it, textbooks say it, and the author's own calculator says it in capital
+     letters, which he finds rude.</p>
+  <p>The author has a personal interest. His name is Zero D. Visor, and for years people have refused to
+     divide by him. As Head of the Department of Counterexamples, he has also relied on zero as the
+     department's most dependable employee: whenever someone claims that division always works, zero is
+     wheeled out to prove them wrong. This paper asks zero, for once, to do something useful instead.</p>
+  <p>The key observation is that "impossible" and "never finishes" are different things. Writing a thesis
+     is not impossible; it merely appears not to finish. We show that division by zero is in the same
+     category: perfectly possible to start, and very hard to stop.</p>
+
+  <h2>2. Division as Taught at School</h2>
+  <p>For integers $a \ge 0$ and $b \ge 0$, the school method of division is the following algorithm.</p>
+
+<pre class="bib">Algorithm DIVIDE(a, b)
+  1. q := 0
+  2. while a ≥ b:
+  3.     a := a − b
+  4.     q := q + 1
+  5. return q</pre>
+
+  <div class="env">
+    <span class="label">Proposition 1.</span>
+    If $b \geq 1$, then DIVIDE$(a, b)$ stops after $\lfloor a/b \rfloor$ passes of the loop and returns
+    $\lfloor a/b \rfloor$.
+  </div>
+
+  <div class="env proof">
+    <span class="label">Proof.</span>
+    Each pass removes $b \geq 1$ from $a$, so after $k$ passes the remainder is $a - kb$. The loop stops at
+    the first $k$ with $a - kb &lt; b$, which is $k = \lfloor a/b \rfloor$, and $q$ counts the passes.
+    <span class="qed">$\blacksquare$</span>
+  </div>
+
+  <p>Nothing in the algorithm checks whether $b = 0$. It does not complain, raise an error or display
+     "Math ERROR". It simply begins. We consider this the correct attitude towards zero, and towards most
+     research problems.</p>
+
+  <h2>3. Main Results</h2>
+
+  <div class="env">
+    <span class="label">Theorem 2 (Division by Zero Is Possible).</span>
+    For every $a \geq 0$, the algorithm DIVIDE$(a, 0)$ starts successfully, runs forever, and its quotient
+    $q$ tends to $\infty$.
+  </div>
+
+  <div class="env proof">
+    <span class="label">Proof.</span>
+    With $b = 0$, line 3 leaves $a$ unchanged, so the test $a \geq 0$ in line 2 is true at every pass. The
+    loop never ends, and after $k$ passes $q = k$. Hence $q \to \infty$.
+    <span class="qed">$\blacksquare$</span>
+  </div>
+
+  <p>So the algorithm agrees with computer arithmetic, which sets $1 \div 0 = \infty$ [7]. The difference is
+     that computers simply announce this, while our algorithm actually <em>counts</em> to it, which we find
+     more honest.</p>
+
+  <div class="env">
+    <span class="label">Corollary 3 (Zero divided by zero).</span>
+    DIVIDE$(0, 0)$ also runs forever, with $q \to \infty$.
+  </div>
+
+  <p>Computers answer $0 \div 0$ with NaN, "Not a Number" [7]. Our algorithm answers "still working",
+     which is not a number either, but is at least polite.</p>
+
+  <div class="env">
+    <span class="label">Theorem 4 (The Halting Problem, Solved).</span>
+    DIVIDE$(a, b)$ halts if and only if $b \geq 1$.
+  </div>
+
+  <div class="env proof">
+    <span class="label">Proof.</span>
+    Proposition 1 and Theorem 2.
+    <span class="qed">$\blacksquare$</span>
+  </div>
+
+  <p>Turing proved that no algorithm can decide, for every program, whether it halts [6]. We have decided
+     it for one program. We consider this a promising start and expect to finish the remaining programs in
+     a follow-up paper.</p>
+
+  <h2>4. Experimental Results</h2>
+  <p>Lab 401 started computing DIVIDE$(1, 0)$ on a quantum computer on 27 December 2026. We chose a quantum
+     computer because everybody else seems to have one, and because a laptop would have failed to finish
+     just as well, but with less funding.</p>
+  <p>A quantum computer does not have to count quotients one at a time. We put the quotient into a
+     superposition of all of them at once,
+     $$|0\rangle + |1\rangle + |2\rangle + |3\rangle + \cdots .$$
+     This state cannot be normalised: infinitely many equal amplitudes cannot have squares adding up to $1$.
+     Neither can Lab 401, so we went ahead.</p>
+  <p>Grover's algorithm searches $N$ items in about $\sqrt{N}$ steps instead of $N$ [8]. Applied to our
+     computation, it improves the running time from $\infty$ to $\sqrt{\infty} = \infty$. We report this
+     as a quadratic speedup.</p>
+  <figure class="fig401">
+    <svg viewBox="0 0 560 150" role="img" aria-label="A progress bar for computing 1 divided by 0 on a quantum computer, stuck at 99 percent, with the quotient in a superposition" xmlns="http://www.w3.org/2000/svg">
+      <text x="20" y="32" font-family="Georgia, serif" font-size="16" fill="#1d1d1f">Computing 1 ÷ 0 on a quantum computer …</text>
+      <rect x="20" y="48" width="520" height="26" rx="4" fill="#fff" stroke="#d9d4cc" stroke-width="2"/>
+      <rect x="22" y="50" width="511" height="22" rx="3" fill="#7a1f2b"/>
+      <text x="280" y="66" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#fff" text-anchor="middle" font-weight="bold">99%</text>
+      <text x="20" y="104" font-family="Georgia, serif" font-size="14" fill="#5f6368">Quotient so far: |0⟩ + |1⟩ + |2⟩ + |3⟩ + ⋯ (not normalised)</text>
+      <text x="20" y="130" font-family="Georgia, serif" font-size="14" fill="#5f6368">Estimated time remaining: ∞</text>
+    </svg>
+    <figcaption><b>Figure 1.</b> The progress bar of DIVIDE$(1, 0)$ on the quantum computer. The last 1% is expected
+      to take the rest of time, as is usual for the last 1% of anything, quantum or classical.</figcaption>
+  </figure>
+
+  <p>Every few microseconds the qubits decohere, the superposition collapses, and the quotient comes out as
+     a random number. Our colleagues working on quantum random number generators have asked for the output.
+     Like every Lab 401 project, this one has become a random number generator.</p>
+  <p>We added quantum error correction to protect the computation from errors. It did not protect the
+     divisor. Quantum noise flipped one bit of $b$, turning $b = 0$ into $b = 1$. The error correction did not
+     object, since it had never been told that zero was the correct value, and neither had anybody else.
+     The test $a \geq b$ was now run with $b = 1$, one last subtraction left $a = 0$, and the algorithm stopped.
+     It returned
+     $$1 \div 0 = 401104.$$
+     By [2], this is a palindrome in every base larger than itself. By inspection, it is also a palindrome in
+     base 10, and it contains the number of our lab twice. We take this as a sign.</p>
+  <p>We ran the experiment again and obtained $1 \div 0 = 17$. Hence $401104 = 17$, a result we have
+     forwarded to the Department of Counterexamples. The general situation is described by the following
+     theorem.</p>
+
+  <div class="env">
+    <span class="label">Theorem 5 (Noise Helps).</span>
+    Suppose that at each pass of the loop, independently and with probability $p &gt; 0$, noise changes the
+    divisor $b = 0$ into some $b' \geq 1$. Then DIVIDE$(a, 0)$ stops with probability $1$. The number $K$ of
+    passes made before the noise strikes satisfies $\Pr(K = k) = (1-p)^k\, p$, and its expected value is
+    $$\mathbb{E}[K] = \frac{1-p}{p}.$$
+  </div>
+
+  <div class="env proof">
+    <span class="label">Proof.</span>
+    The probability that no noise occurs in the first $k$ passes is $(1-p)^k$, which tends to $0$. Once
+    $b' \geq 1$, the algorithm stops by Proposition 1. The distribution of $K$ is geometric, with mean
+    $(1-p)/p$. <span class="qed">$\blacksquare$</span>
+  </div>
+
+  <p>So on a noisy quantum computer, the answer to $1 \div 0$ is finite on average. The quieter the
+     computer, the larger the answer, and a perfect quantum computer ($p = 0$) gives $\infty$, in agreement
+     with Theorem 2. For the first time in history, a quantum computer works better the worse it is
+     built. Theorem 4 is unaffected: it is a statement about the algorithm, and the algorithm did nothing
+     wrong.</p>
+
+  <h2>5. Relation to Earlier Work</h2>
+  <p>Division by zero turns out to have been hiding in every earlier paper of this journal.</p>
+  <ul>
+    <li><strong>P vs NP [1].</strong> Paper [1] solved $NP = P$ by factoring, $(N-1)P = 0$, and never once
+        divided by $P$. We now understand why. In the case $P = 0$, dividing by $P$ would have started
+        DIVIDE$(\cdot, 0)$, and paper [1] would still be running.</li>
+    <li><strong>Palindromes [2].</strong> At every step, the running quotient $q$ is a non-negative integer,
+        and so by [2] it is a palindrome in every base larger than $q$. Our computation therefore produces a
+        palindrome every second, a billion times a second, forever. Nobody asked for this.</li>
+    <li><strong>Bouquets [3].</strong> The flowchart of DIVIDE$(a, 0)$, once it starts, is a single loop. By
+        [3], a loop is equivalent to a circle. The algorithm is therefore going round in circles, and this
+        is a topological invariant, not a character flaw.</li>
+    <li><strong>The class $\mathcal{O}(0)$ [4].</strong> The question "Does DIVIDE$(a, 0)$ halt?" always has
+        the answer no, so by [4] it lies in $\mathcal{O}(0)$ and is solved by the blind machine that always
+        says no. Our algorithm takes infinite time; the blind machine takes none. Between them, they cover
+        all of complexity theory.</li>
+    <li><strong>Planarity [5].</strong> The flowchart of DIVIDE has four boxes and no crossings, so it is
+        planar without any handles. We are told this is the first Lab 401 result that needed no coffee mug.</li>
+  </ul>
+
+  <h2>6. Applications</h2>
+  <ol>
+    <li><strong>Deadlines.</strong> Time to finish a thesis equals pages remaining divided by pages written
+        per day. On days when pages written per day is zero, the formula is now well defined: it starts a
+        computation that never ends, which matches observation.</li>
+    <li><strong>Sharing.</strong> Sharing one samosa among zero people by repeated subtraction gives each
+        person more and more samosa, forever. The samosa is not consumed, since nobody is there to eat it.
+        Lab 401 regards this as the ideal samosa.</li>
+    <li><strong>Calculators.</strong> We propose that calculators replace "Math ERROR" with a spinning
+        wheel. The answer is the same, but the experience is calmer.</li>
+  </ol>
+
+  <h2>7. Response to Reviewer 2</h2>
+  <div class="r2box">
+    <p><strong>Reviewer 2:</strong> When will the computation finish?</p>
+    <p><strong>Author:</strong> We will let the referee know.</p>
+    <p><strong>Reviewer 2:</strong> Please report the final quotient.</p>
+    <p><strong>Author:</strong> It will be included in the revised version.</p>
+    <p><strong>Reviewer 2:</strong> Theorem 2 says the computation never finishes. Section 4 says it finished.</p>
+    <p><strong>Author:</strong> It finished by mistake. We have reported the mistake to the qubits.</p>
+    <p><strong>Reviewer 2:</strong> Please add more experiments.</p>
+    <p><strong>Author:</strong> Each new experiment gives a new value of $1 \div 0$. We already have two,
+       and they disagree. A third would only start an argument.</p>
+  </div>
+
+  <h2>8. Open Problems</h2>
+  <ol>
+    <li>Will the computation of $1 \div 0$ ever finish? (No, by Theorem 2. Yes, by Theorem 5. We will settle
+        the matter by measuring it, which will settle nothing.)</li>
+    <li>Is dividing by $\varepsilon$ for very small $\varepsilon$ almost as good? (Yes: it finishes, after
+        about $1/\varepsilon$ steps. Dr. Epsilon Delta of our board has done this for years and wishes to
+        be recognised.)</li>
+    <li>If the refrigerator is switched off, does $1 \div 0$ become possible to stop? We are not going to
+        find out. The plug is taped in.</li>
+  </ol>
+
+  <h2>9. Conclusion</h2>
+  <p>Division by zero is possible. The algorithm everybody learned at school accepts it, starts
+     immediately, and counts towards $\infty$ forever, in full agreement with computer arithmetic, only slower. On a real quantum computer it stops early and gives a
+     finite answer, a different one each time, which is the most honest description of $1 \div 0$ we know.
+     "Impossible" and "never finishes" are different things, and we encourage readers to remember the
+     difference the next time somebody asks how their thesis is going.</p>
+
+  <h2>Acknowledgements</h2>
+  <p>The author thanks the quantum computer, which has been dividing by zero without complaint since
+     27 December 2026; its dilution refrigerator, for keeping the qubits close to absolute zero, the only zero
+     in this paper that behaved; Alan Turing, for making the author's one solved halting problem feel important; and the tea and
+     coffee suppliers of Lab 401, whose deliveries, like this computation, are always about to arrive.</p>
+
+  <h2>References</h2>
+  <ol class="refs">
+    <li>I. Entity, "NP = P if and only if P = 0 or N = 1," <em>Journal 401</em>, vol. 1, no. 1, pp. 1–1, 2026. DOI: 10.401/P(N-1)=0. <a href="https://journal-401.github.io/Journal-401/papers/j401-2026-001.html">Read it here</a></li>
+    <li>Z. D. Visor, "All non-negative integers are palindromes," <em>Journal 401</em>, vol. 1, no. 1, pp. 2–2, 2026. DOI: 10.401/12321. <a href="https://journal-401.github.io/Journal-401/papers/j401-2026-002.html">Read it here</a></li>
+    <li>Z. D. Visor, "Every connected graph is a bouquet," <em>Journal 401</em>, vol. 1, no. 1, pp. 3–3, 2026. DOI: 10.401/E-V+1. <a href="https://journal-401.github.io/Journal-401/papers/j401-2026-003.html">Read it here</a></li>
+    <li>I. Entity, "The complexity class $\mathcal{O}(0)$: problems solved in one second, in the mind, blindly," <em>Journal 401</em>, vol. 1, no. 1, pp. 4–4, 2026. DOI: 10.401/0. <a href="https://journal-401.github.io/Journal-401/papers/j401-2026-004.html">Read it here</a></li>
+    <li>Z. D. Visor, "Every graph is planar," <em>Journal 401</em>, vol. 1, no. 1, pp. 5–5, 2026. DOI: 10.401/K5-on-a-mug. <a href="https://journal-401.github.io/Journal-401/papers/j401-2026-005.html">Read it here</a></li>
+    <li>A. M. Turing, "On computable numbers, with an application to the Entscheidungsproblem," <em>Proceedings of the London Mathematical Society</em>, s2-42, pp. 230–265, 1936–37.</li>
+    <li><em>IEEE Standard for Floating-Point Arithmetic</em>, IEEE Std 754-2019, 2019.</li>
+    <li>L. K. Grover, "A fast quantum mechanical algorithm for database search," <em>Proceedings of the 28th Annual ACM Symposium on Theory of Computing</em>, pp. 212–219, 1996.</li>
+  </ol>
+
+  <h2 id="cite">How to Cite</h2>
+  <p>Z. D. Visor, "Division by zero is possible," <em>Journal 401</em>, vol. 1, no. 1, pp. 6–∞, 2026.
+     DOI: 10.401/still-running.</p>
+<pre class="bib">@article{visor2026division,
+  title     = {Division by Zero Is Possible},
+  author    = {Visor, Zero D.},
+  journal   = {Journal 401},
+  publisher = {LAB-401, ``Best in the whole Universe'', Republic of 401, Milky Brew Galaxy},
+  volume    = {1},
+  number    = {1},
+  pages     = {6--$\infty$},
+  year      = {2026},
+  doi       = {10.401/still-running},
+  note      = {J401.2026.006}
+}</pre>
+
+  <p class="footnote">This is a humorous article. Its theorems are true: repeated subtraction of zero never
+     terminates, on any computer, quantum or not. Theorem 5 is true for the simple noise model it states. The quantum experiment, and its two answers, did not happen. In ordinary arithmetic, division by zero is undefined, and your calculator is right to
+     refuse.</p>
+</article>
+
+<footer>© 2026 Journal 401 · Published by LAB-401, “Best in the whole Universe”, Republic of 401, Milky Brew Galaxy · Released under CC BY 4.0</footer>
+
+</body>
+</html>
