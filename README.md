@@ -29,7 +29,8 @@ papers/j401-2026-003.html           Paper 3: "Every Connected Graph Is a Bouquet
 papers/j401-2026-004.html           Paper 4: "The Complexity Class 𝒪(0): Problems Solved in One Second, in the Mind, Blindly"
 papers/j401-2026-005.html           Paper 5: "Every Graph Is Planar"
 papers/j401-2026-006.html           Paper 6: "Division by Zero Is Possible"
-papers/j401-2026-007.html           Paper 7: "There Is No Prime Number"assets/style.css                    Shared style
+papers/j401-2026-007.html           Paper 7: "There Is No Prime Number"
+assets/style.css                    Shared style
 assets/config.js                    YOUR REPO NAME GOES HERE (one line)
 .github/ISSUE_TEMPLATE/             Submission form and referee report form
 .nojekyll                           Tells GitHub Pages to serve the files as they are
