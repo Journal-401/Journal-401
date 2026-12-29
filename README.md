@@ -30,6 +30,7 @@ papers/j401-2026-004.html           Paper 4: "The Complexity Class 𝒪(0): Prob
 papers/j401-2026-005.html           Paper 5: "Every Graph Is Planar"
 papers/j401-2026-006.html           Paper 6: "Division by Zero Is Possible"
 papers/j401-2026-007.html           Paper 7: "There Is No Prime Number"
+papers/j401-2026-008.html           Paper 8: "NP = P or NP ≠ P? Lab 401 Settles an Argument with Itself"
 assets/style.css                    Shared style
 assets/config.js                    YOUR REPO NAME GOES HERE (one line)
 .github/ISSUE_TEMPLATE/             Submission form and referee report form
