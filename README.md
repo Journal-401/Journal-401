@@ -23,15 +23,15 @@ The in-house journal of Lab 401. Made for fun only.
 index.html                          Home page (current issue, about, board, submit)
 submit.html                         Author guidelines + "Submit your paper" button
 editor.html                         Editor's Desk (locked, invited editors only; built from the private kit)
-papers/j401-2026-001.html           Paper 1: "NP = P if and only if P = 0 or N = 1"
-papers/j401-2026-002.html           Paper 2: "All Non-negative Integers Are Palindromes"
-papers/j401-2026-003.html           Paper 3: "Every Connected Graph Is a Bouquet"
-papers/j401-2026-004.html           Paper 4: "The Complexity Class 𝒪(0): Problems Solved in One Second, in the Mind, Blindly"
-papers/j401-2026-005.html           Paper 5: "Every Graph Is Planar"
-papers/j401-2026-006.html           Paper 6: "Division by Zero Is Possible"
-papers/j401-2026-007.html           Paper 7: "There Is No Prime Number"
-papers/j401-2026-008.html           Paper 8: "NP = P or NP ≠ P? Lab 401 Settles an Argument with Itself"
 papers/j401-2026-009.html           Paper 9: "Schrödinger's Equation: True and False at the Same Time"
+papers/j401-2026-008.html           Paper 8: "NP = P or NP ≠ P? Lab 401 Settles an Argument with Itself"
+papers/j401-2026-007.html           Paper 7: "There Is No Prime Number"
+papers/j401-2026-006.html           Paper 6: "Division by Zero Is Possible"
+papers/j401-2026-005.html           Paper 5: "Every Graph Is Planar"
+papers/j401-2026-004.html           Paper 4: "The Complexity Class 𝒪(0): Problems Solved in One Second, in the Mind, Blindly"
+papers/j401-2026-003.html           Paper 3: "Every Connected Graph Is a Bouquet"
+papers/j401-2026-002.html           Paper 2: "All Non-negative Integers Are Palindromes"
+papers/j401-2026-001.html           Paper 1: "NP = P if and only if P = 0 or N = 1"
 assets/style.css                    Shared style
 assets/config.js                    YOUR REPO NAME GOES HERE (one line)
 .github/ISSUE_TEMPLATE/             Submission form and referee report form
@@ -86,3 +86,5 @@ opens it with a personal invitation code. The source, the build script and
 the list of codes live in a separate private kit (`editor-desk-private`).
 Never add that kit to this repository. To change the desk or the list of
 editors, edit the kit, run its build script, and replace `editor.html` here.
+
+
