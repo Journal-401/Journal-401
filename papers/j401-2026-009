@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Schrödinger's Equation: True and False at the Same Time — Journal 401</title>
+  <link rel="stylesheet" href="../assets/style.css">
+  <script>
+    window.MathJax = { tex: { inlineMath: [['$','$'], ['\\(','\\)']] } };
+  </script>
+  <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+  <style>
+    .r2box { background: #fbf7ef; border-left: 4px solid #b8860b; padding: 0.8rem 1.1rem; margin: 1rem 0; }
+    .r2box p { margin: 0.4rem 0; }
+    .fig401 { margin: 1.6rem 0; text-align: center; }
+    .fig401 svg { width: 100%; height: auto; max-width: 640px; }
+    .fig401 figcaption { font-size: 0.88rem; color: var(--muted); margin-top: 0.4rem; text-align: left; }
+    .fig401 figcaption b { color: var(--ink); }
+  </style>
+</head>
+<body>
+
+<div class="topbar"><div class="wrap">
+  <a href="../index.html">← Journal 401</a>
+  <span>Vol. 1, Issue 1 · December 2401</span>
+</div></div>
+
+<article class="article">
+  <div class="crumb"><a href="../index.html">Journal 401</a> › Volume 1 › Issue 1 › J401.2026.009</div>
+
+  <div class="type">Research Article</div>
+  <h1>Schrödinger's Equation: True and False at the Same Time</h1>
+  <div class="authors">Dr. Zero D. Visor</div>
+  <div class="affil">Lab 401, Department of Counterexamples</div>
+
+  <div class="dates">
+    <span><strong>Received:</strong> 31 December 2026</span>
+    <span><strong>Accepted:</strong> 31 December 2026</span>
+    <span><strong>Published:</strong> 31 December 2026</span>
+    <span><strong>Handling editor:</strong> Dr. Zero D. Visor (also the author; the two were in superposition until the paper was read)</span>
+    <span><strong>DOI:</strong> <a href="#cite">10.401/true+false</a></span>
+  </div>
+
+  <div class="abstract">
+    <h2>Abstract</h2>
+    <p>For two thousand years, mathematics has insisted that an equation is either true or false.
+       Physics gave up this kind of thing a century ago, when a cat was allowed to be alive and dead at
+       once, and nobody has complained except the cat. We extend the same freedom to equations. We give
+       a classical law of logic that is true and false at the same time, depending on whether you ask a
+       coin or a qubit, and we show that $NP = P$ holds in quantum optics if and only if exactly one
+       photon is present. This settles, or at least superposes, the recent dispute in Lab 401, where
+       $NP = P$ and $NP \neq P$ were both proved within a week and then debated for eleven minutes. The
+       author wrote one of the two proofs, so he is now right twice, which is the most a superposition
+       allows.</p>
+    <p class="keywords"><strong>Keywords:</strong> quantum logic; superposition; truth values; number operator; measurement; cats; tea; coffee</p>
+  </div>
+
+  <h2>1. Introduction</h2>
+  <p>Every student is taught that an equation is either true or false. $2 + 2 = 4$ is true, $2 + 2 = 5$
+     is false, and $2 + 2 = 4$ on Mondays is a sign that the student needs coffee. This principle, the
+     law of the excluded middle, has served mathematics well, mainly because nobody in mathematics
+     was ever brave enough to check.</p>
+  <p>Lab 401 has now checked, by accident. Its first paper proved $NP = P$ with one line of algebra
+     [1]. Five days later, the present author proved $NP \neq P$ by noticing that the letter P has a hole
+     and the letter N does not [3]. A formal debate followed [8], at the end of which Dr. Con Jecture
+     stood up and announced that both sides were right. Asked for a proof, he explained that proofs were
+     not his department. The author, who was on one of the sides, has written the proof for him, mainly
+     so that he can be on both.</p>
+  <p>The key idea comes from physics, which has a long tradition of being right and wrong at the same
+     time. If a cat can be alive and dead until somebody opens the box, we see no reason why an
+     equation should not be true and false until somebody reads the paper. Most of our papers, we
+     note, have so far remained in this state.</p>
+
+  <h2>2. Truth Values as Qubits</h2>
+  <p>Classically, a statement has one of two truth values. Quantum mechanically, we allow any
+     combination of them.</p>
+
+  <div class="env">
+    <span class="label">Definition 1.</span>
+    The <em>truth state</em> of a statement is a unit vector
+    $|\psi\rangle = \alpha\,|\mathrm{true}\rangle + \beta\,|\mathrm{false}\rangle$, with
+    $|\alpha|^2 + |\beta|^2 = 1$. Checking the statement gives "true" with probability $|\alpha|^2$
+    and "false" with probability $|\beta|^2$ [11].
+  </div>
+
+  <p>Classical mathematics is the special case $\alpha = 0$ or $\beta = 0$: a small and rather boring
+     corner of Hilbert space, where mathematicians have lived for two thousand years without once
+     looking out of the window.</p>
+
+  <figure class="fig401">
+    <svg viewBox="0 0 560 270" role="img" aria-label="A truth qubit with true at the top and false at the bottom; NP = P sits on the equator; Reviewer 2 always lands on false" xmlns="http://www.w3.org/2000/svg"><circle cx="230" cy="130" r="95" fill="#fbf9f5" stroke="#d9d4cc" stroke-width="2"/><ellipse cx="230" cy="130" rx="95" ry="26" fill="none" stroke="#d9d4cc" stroke-width="1.5" stroke-dasharray="5 5"/><circle cx="230.0" cy="35.0" r="5" fill="#1d1d1f"/><text x="230.0" y="23.0" font-family="Georgia, serif" font-size="15" fill="#1d1d1f" text-anchor="middle" >|true⟩</text><circle cx="230.0" cy="225.0" r="5" fill="#1d1d1f"/><text x="230.0" y="249.0" font-family="Georgia, serif" font-size="15" fill="#1d1d1f" text-anchor="middle" >|false⟩</text><line x1="230.0" y1="130.0" x2="318.4" y2="140.0" stroke="#7a1f2b" stroke-width="3" stroke-linecap="round"/><circle cx="318.4" cy="140.0" r="5" fill="#7a1f2b"/><text x="328.4" y="144.0" font-family="Georgia, serif" font-size="13" fill="#7a1f2b" text-anchor="start" >NP = P in Lab 401</text><text x="328.4" y="162.0" font-family="Georgia, serif" font-size="12" fill="#5f6368" text-anchor="start" font-style="italic">(a normal Tuesday)</text><line x1="123.0" y1="70.0" x2="123.0" y2="215.0" stroke="#b8860b" stroke-width="2.5" stroke-linecap="round"/><path d="M117,207 L123,219 L129,207" fill="none" stroke="#b8860b" stroke-width="2.5"/><text x="115.0" y="58.0" font-family="Georgia, serif" font-size="12" fill="#b8860b" text-anchor="end" >Reviewer 2:</text><text x="115.0" y="74.0" font-family="Georgia, serif" font-size="12" fill="#b8860b" text-anchor="end" >always here</text></svg>
+    <figcaption><b>Figure 1.</b> The truth qubit. Classical mathematics lives at the two poles. Lab 401's $NP = P$ lives on the equator. Reviewer 2 lives at the bottom.</figcaption>
+  </figure>
+
+  <div class="env">
+    <span class="label">Example 2 (The state of Lab 401).</span>
+    After [1] and [3], the truth state of "$NP = P$" in Lab 401 is
+    $\tfrac{1}{\sqrt 2}\big(|\mathrm{true}\rangle + |\mathrm{false}\rangle\big)$, which physicists call
+    an equal superposition and which we call a normal Tuesday.
+  </div>
+
+  <div class="env">
+    <span class="label">Example 3 (Entanglement).</span>
+    The author cited the proof of $NP = P$ and wrote the proof of $NP \neq P$. His position and the
+    truth of $NP = P$ are therefore entangled:
+    $$\tfrac{1}{\sqrt 2}\big(|\mathrm{true}\rangle|\mathrm{left}\rangle +
+      |\mathrm{false}\rangle|\mathrm{right}\rangle\big),$$
+    where left and right refer to the coffee machine. Observing where he sits collapses the P vs NP
+    problem. He has been asked not to move, and, as handling editor, has asked himself the same.
+  </div>
+
+  <h2>3. A Law That Is True and False</h2>
+  <p>Here is our first real result. Every logic course teaches the distributive law
+     $$p \wedge (q \vee r) = (p \wedge q) \vee (p \wedge r),$$
+     read "$p$ and ($q$ or $r$)" equals "($p$ and $q$) or ($p$ and $r$)". It is true for coins, switches and Boolean algebra. Birkhoff and
+     von Neumann observed that it fails for quantum systems [9].</p>
+
+  <div class="env">
+    <span class="label">Theorem 4.</span>
+    The distributive law is true in classical logic and false in quantum logic.
+  </div>
+
+  <div class="env proof">
+    <span class="label">Proof.</span>
+    Classically, check all eight cases. For a qubit, statements are subspaces of $\mathbb{C}^2$,
+    "and" is intersection and "or" is the span [9]. Let $p$ = "spin up", spanned by $|0\rangle$; let
+    $q$ and $r$ be "spin right" and "spin left", spanned by $|+\rangle$ and $|-\rangle$. Then
+    $q \vee r$ is all of $\mathbb{C}^2$, so the left side is $p$. But $p$ meets neither $q$ nor $r$,
+    so $p \wedge q$ and $p \wedge r$ are both $\{0\}$, and the right side is $\{0\}$. Since
+    $p \neq \{0\}$, the law fails.
+    <span class="qed">$\blacksquare$</span>
+  </div>
+
+  <p>So one and the same equation is true and false, depending on whether it is asked about a coin or a
+     qubit. In words: the electron is spin up, and it is either spin right or spin left; but it is not
+     spin up and right, and it is not spin up and left. Classical logicians find this distressing.
+     Electrons have never attended a logic course, and it shows.</p>
+
+  <figure class="fig401">
+    <svg viewBox="0 0 660 245" role="img" aria-label="Three lines through the origin showing that p and (q or r) is p, while (p and q) or (p and r) is only the origin" xmlns="http://www.w3.org/2000/svg"><line x1="20.0" y1="110.0" x2="200.0" y2="110.0" stroke="#d9d4cc" stroke-width="1" stroke-linecap="round"/><line x1="110.0" y1="20.0" x2="110.0" y2="200.0" stroke="#d9d4cc" stroke-width="1" stroke-linecap="round"/><line x1="25.0" y1="110.0" x2="195.0" y2="110.0" stroke="#7a1f2b" stroke-width="3.5" stroke-linecap="round"/><text x="198.0" y="104.0" font-family="Georgia, serif" font-size="15" fill="#7a1f2b" text-anchor="end" font-style="italic">p</text><line x1="40.0" y1="180.0" x2="180.0" y2="40.0" stroke="#1d1d1f" stroke-width="2.2" stroke-linecap="round"/><text x="186.0" y="40.0" font-family="Georgia, serif" font-size="15" fill="#1d1d1f" text-anchor="start" font-style="italic">q</text><line x1="40.0" y1="40.0" x2="180.0" y2="180.0" stroke="#1d1d1f" stroke-width="2.2" stroke-linecap="round"/><text x="186.0" y="188.0" font-family="Georgia, serif" font-size="15" fill="#1d1d1f" text-anchor="start" font-style="italic">r</text><text x="110.0" y="228.0" font-family="Georgia, serif" font-size="12" fill="#5f6368" text-anchor="middle" >spin up (p), right (q), left (r)</text><rect x="240" y="20" width="180" height="180" fill="#f6eef0"/><line x1="240.0" y1="110.0" x2="420.0" y2="110.0" stroke="#d9d4cc" stroke-width="1" stroke-linecap="round"/><line x1="330.0" y1="20.0" x2="330.0" y2="200.0" stroke="#d9d4cc" stroke-width="1" stroke-linecap="round"/><line x1="245.0" y1="110.0" x2="415.0" y2="110.0" stroke="#7a1f2b" stroke-width="3.5" stroke-linecap="round"/><text x="330.0" y="228.0" font-family="Georgia, serif" font-size="13" fill="#1d1d1f" text-anchor="middle" >p ∧ (q ∨ r) = p</text><text x="330.0" y="40.0" font-family="Georgia, serif" font-size="11" fill="#5f6368" text-anchor="middle" >q ∨ r = the whole plane</text><line x1="460.0" y1="110.0" x2="640.0" y2="110.0" stroke="#d9d4cc" stroke-width="1" stroke-linecap="round"/><line x1="550.0" y1="20.0" x2="550.0" y2="200.0" stroke="#d9d4cc" stroke-width="1" stroke-linecap="round"/><circle cx="550.0" cy="110.0" r="6" fill="#7a1f2b"/><text x="550.0" y="228.0" font-family="Georgia, serif" font-size="13" fill="#1d1d1f" text-anchor="middle" >(p ∧ q) ∨ (p ∧ r) = {0}</text><text x="558.0" y="100.0" font-family="Georgia, serif" font-size="11" fill="#5f6368" text-anchor="start" >just the origin</text></svg>
+    <figcaption><b>Figure 2.</b> Theorem 4 in pictures (real slice of $\mathbb{C}^2$). Left: the three statements as lines. Middle: "$p$ and ($q$ or $r$)" is the whole red line. Right: "($p$ and $q$) or ($p$ and $r$)" is only the origin. Same law, two answers.</figcaption>
+  </figure>
+
+  <h2>4. NP = P with Exactly One Photon</h2>
+  <p>Paper [1] warned that $NP = P$ can hold with $P \neq 0$ and $N \neq 1$ in rings with zero divisors.
+     Quantum mechanics is full of them, and it also happens to have an operator called $N$.</p>
+  <p>Let $|k\rangle$ be the state of a light mode with exactly $k$ photons. The <em>number operator</em>
+     $N$ counts photons: $N|k\rangle = k\,|k\rangle$ [11]. Let $P_k = |k\rangle\langle k|$ be the
+     projector onto the $k$-photon state.</p>
+
+  <div class="env">
+    <span class="label">Theorem 5.</span>
+    $N P_k = P_k$ if and only if $k = 1$.
+  </div>
+
+  <div class="env proof">
+    <span class="label">Proof.</span>
+    $N P_k = N|k\rangle\langle k| = k\,|k\rangle\langle k| = k P_k$, and $P_k \neq 0$. So
+    $N P_k = P_k$ exactly when $k = 1$.
+    <span class="qed">$\blacksquare$</span>
+  </div>
+
+  <p>Thus the P vs NP problem, in quantum optics, is decided by a single photon. With one photon,
+     $NP = P$, even though $P \neq 0$ and $N \neq 1$, in full agreement with the warning in [1]. With two
+     photons, $NP = 2P$, which is twice as equal as necessary. With no photons, $NP = 0 \neq P$: the
+     vacuum votes for Team Topology. A light mode in a superposition of one and two photons therefore
+     keeps $NP = P$ true and false at once, until somebody counts. Nobody in Lab 401 has a photon
+     counter, so the question remains open.</p>
+
+  <figure class="fig401">
+    <svg viewBox="0 0 620 200" role="img" aria-label="Photon number states zero, one and two; NP equals P only for exactly one photon" xmlns="http://www.w3.org/2000/svg"><line x1="60.0" y1="175.0" x2="170.0" y2="175.0" stroke="#5f6368" stroke-width="2.5" stroke-linecap="round"/><text x="40.0" y="180.0" font-family="Georgia, serif" font-size="15" fill="#1d1d1f" text-anchor="end" >|0⟩</text><text x="195.0" y="180.0" font-family="Georgia, serif" font-size="14" fill="#5f6368" text-anchor="start" >NP = 0</text><text x="275.0" y="180.0" font-family="Georgia, serif" font-size="14" fill="#5f6368" text-anchor="start" >≠ P</text><text x="315.0" y="180.0" font-family="Georgia, serif" font-size="13" fill="#5f6368" text-anchor="start" font-style="italic">the vacuum votes for Team Topology</text><line x1="60.0" y1="115.0" x2="170.0" y2="115.0" stroke="#7a1f2b" stroke-width="3.5" stroke-linecap="round"/><text x="40.0" y="120.0" font-family="Georgia, serif" font-size="15" fill="#1d1d1f" text-anchor="end" >|1⟩</text><circle cx="90" cy="101" r="7" fill="#f5c518" stroke="#b8860b" stroke-width="1.5"/><text x="195.0" y="120.0" font-family="Georgia, serif" font-size="14" fill="#7a1f2b" text-anchor="start" >NP = P</text><text x="275.0" y="120.0" font-family="Georgia, serif" font-size="14" fill="#7a1f2b" text-anchor="start" >✓</text><text x="315.0" y="120.0" font-family="Georgia, serif" font-size="13" fill="#5f6368" text-anchor="start" font-style="italic">exactly one photon: the only rung that agrees</text><line x1="60.0" y1="55.0" x2="170.0" y2="55.0" stroke="#5f6368" stroke-width="2.5" stroke-linecap="round"/><text x="40.0" y="60.0" font-family="Georgia, serif" font-size="15" fill="#1d1d1f" text-anchor="end" >|2⟩</text><circle cx="90" cy="41" r="7" fill="#f5c518" stroke="#b8860b" stroke-width="1.5"/><circle cx="112" cy="41" r="7" fill="#f5c518" stroke="#b8860b" stroke-width="1.5"/><text x="195.0" y="60.0" font-family="Georgia, serif" font-size="14" fill="#5f6368" text-anchor="start" >NP = 2P</text><text x="275.0" y="60.0" font-family="Georgia, serif" font-size="14" fill="#5f6368" text-anchor="start" >≠ P</text><text x="315.0" y="60.0" font-family="Georgia, serif" font-size="13" fill="#5f6368" text-anchor="start" font-style="italic">twice as equal as necessary</text></svg>
+    <figcaption><b>Figure 3.</b> Theorem 5. The yellow dots are photons. The P vs NP problem is decided by the middle rung.</figcaption>
+  </figure>
+
+  <div class="env">
+    <span class="label">Remark (Palindromes).</span>
+    The Bell state $\tfrac{1}{\sqrt 2}(|00\rangle + |11\rangle)$ is made of labels that read the same
+    backwards. In the spirit of [2], we call it palindromic. Its sister
+    $\tfrac{1}{\sqrt 2}(|01\rangle + |10\rangle)$ is not palindromic term by term, but it reads the same
+    backwards as a whole, which we consider cheating, and also beautiful.
+  </div>
+
+  <h2>5. Quantum Readings of Earlier Papers</h2>
+  <ul>
+    <li><strong>Bouquets [3].</strong> In Figure 1, Lab 401's $NP = P$ lives on the equator, which is a circle,
+        which by [3] is a bouquet with one flower. Quantum logic has been sent flowers.</li>
+    <li><strong>The class $\mathcal{O}(0)$ [4].</strong> Paper [4] left quantum blind minds as an exercise. We
+        have done it: a blind qubit in the state $\tfrac{1}{\sqrt2}(|\mathrm{yes}\rangle + |\mathrm{no}\rangle)$
+        decides both languages of $\mathcal{O}(0)$ at once, and exactly one of them after you look.</li>
+    <li><strong>Planarity [5].</strong> The sphere of Figure 1 has no handles, so by [5] it carries only planar
+        graphs. In this one respect, quantum mechanics is more conservative than a coffee mug.</li>
+    <li><strong>Division by zero [6].</strong> The quantum computer of [6], still dividing $1$ by $0$, was asked
+        whether $NP = P$. It answered $17$. We are treating this as a superposition of yes and no.</li>
+    <li><strong>No primes [7].</strong> Theorem 5 singles out $k = 1$, the one photon number that was never
+        prime. After [7] it has plenty of company, but it is still the only one that makes $NP = P$.</li>
+  </ul>
+
+  <h2>6. The Measurement Problem in Refereeing</h2>
+  <p>A submitted paper is in a superposition of accepted and rejected. Refereeing is a measurement,
+     and it collapses the state. Most referees are genuinely random. Reviewer 2 is not: Reviewer 2
+     returns "false" with probability one, from every state, which makes Reviewer 2 the only classical
+     object in Lab 401.</p>
+  <p>Quantum mechanics also forbids copying an unknown state [10]. Since our proofs are now quantum,
+     nobody can copy them. Plagiarism of Lab 401 papers is therefore physically impossible. So,
+     unfortunately, is making a backup.</p>
+
+  <h2>7. Response to Reviewer 2</h2>
+  <div class="r2box">
+    <p><strong>Reviewer 2:</strong> An equation cannot be true and false at the same time.</p>
+    <p><strong>Author:</strong> We thank the referee for this measurement. The referee's state has now
+       collapsed to "false", as it always does.</p>
+    <p><strong>Reviewer 2:</strong> Have you tried it with a quantum computer?</p>
+    <p><strong>Author:</strong> For the first time, yes. It agrees with us with probability $\tfrac12$.</p>
+    <p><strong>Reviewer 2:</strong> Then I reject the paper.</p>
+    <p><strong>Author:</strong> Until the editor opens your report, you have also accepted it.</p>
+  </div>
+
+  <h2>8. Applications</h2>
+  <ol>
+    <li><strong>Exams.</strong> A true-or-false question may now be answered with
+        $\tfrac{1}{\sqrt 2}(|\mathrm{true}\rangle + |\mathrm{false}\rangle)$. The examiner's marking
+        collapses it, and the student scores full marks with probability $\tfrac12$, which is better
+        than most of us managed classically.</li>
+    <li><strong>Coffee.</strong> A cup of coffee in Lab 401 is in a superposition of hot and cold until
+        somebody drinks it. Repeated experiments show that it always collapses to cold. We suspect
+        decoherence, or meetings.</li>
+    <li><strong>Deadlines.</strong> A paper due on Friday is both finished and not finished until the
+        advisor asks to see it. Lab 401 students are advised to keep it unobserved for as long as
+        possible.</li>
+  </ol>
+
+  <h2>9. Open Problems</h2>
+  <ol>
+    <li>Is this paper true or false? We have deliberately not read it, to keep the question open.</li>
+    <li>Can Reviewer 2 be put into a superposition? Several attempts have been made. All collapsed
+        immediately.</li>
+    <li>If $NP = P$ is decided by one photon, who switched off the light?</li>
+  </ol>
+
+  <h2>10. Conclusion</h2>
+  <p>An equation can be true and false at the same time: the distributive law is both, depending on who
+     you ask, and $NP = P$ is both, depending on how many photons are in the room. The two Lab 401
+     proofs of $NP = P$ and $NP \neq P$ were therefore never in conflict; they were simply two outcomes
+     of the same measurement. Dr. Con Jecture said so first, in [8]. The author would like it noted that
+     he has the proof, and that he was right on both sides.</p>
+
+  <h2>Acknowledgements</h2>
+  <p>The author thanks Schrödinger's cat for its sacrifice, whichever it turned out to be; Dr. Con Jecture,
+     for believing this before anybody could prove it; himself, for sitting still; and the tea and coffee suppliers of Lab 401, whose deliveries are in a
+     superposition of arrived and not arrived until somebody checks the door.</p>
+
+  <h2>References</h2>
+  <ol class="refs">
+    <li>I. Entity, "NP = P if and only if P = 0 or N = 1," <em>Journal 401</em>, vol. 1, no. 1, pp. 1–1, 2026. DOI: 10.401/P(N-1)=0. <a href="https://journal-401.github.io/Journal-401/papers/j401-2026-001.html">Read it here</a></li>
+    <li>Z. D. Visor, "All non-negative integers are palindromes," <em>Journal 401</em>, vol. 1, no. 1, pp. 2–2, 2026. DOI: 10.401/12321. <a href="https://journal-401.github.io/Journal-401/papers/j401-2026-002.html">Read it here</a></li>
+    <li>Z. D. Visor, "Every connected graph is a bouquet," <em>Journal 401</em>, vol. 1, no. 1, pp. 3–3, 2026. DOI: 10.401/E-V+1. <a href="https://journal-401.github.io/Journal-401/papers/j401-2026-003.html">Read it here</a></li>
+    <li>I. Entity, "The complexity class $\mathcal{O}(0)$: problems solved in one second, in the mind, blindly," <em>Journal 401</em>, vol. 1, no. 1, pp. 4–4, 2026. DOI: 10.401/0. <a href="https://journal-401.github.io/Journal-401/papers/j401-2026-004.html">Read it here</a></li>
+    <li>Z. D. Visor, "Every graph is planar," <em>Journal 401</em>, vol. 1, no. 1, pp. 5–5, 2026. DOI: 10.401/K5-on-a-mug. <a href="https://journal-401.github.io/Journal-401/papers/j401-2026-005.html">Read it here</a></li>
+    <li>Z. D. Visor, "Division by zero is possible," <em>Journal 401</em>, vol. 1, no. 1, pp. 6–∞, 2026. DOI: 10.401/still-running. <a href="https://journal-401.github.io/Journal-401/papers/j401-2026-006.html">Read it here</a></li>
+    <li>Z. D. Visor, "There is no prime number," <em>Journal 401</em>, vol. 1, no. 1, pp. 7–7, 2026. DOI: 10.401/7=2×3.5. <a href="https://journal-401.github.io/Journal-401/papers/j401-2026-007.html">Read it here</a></li>
+    <li>Z. D. Visor, "NP = P or NP ≠ P? Lab 401 settles an argument with itself," <em>Journal 401</em>, vol. 1, no. 1, pp. 8–8, 2026. DOI: 10.401/agree-to-disagree. <a href="https://journal-401.github.io/Journal-401/papers/j401-2026-008.html">Read it here</a></li>
+    <li>G. Birkhoff and J. von Neumann, "The logic of quantum mechanics," <em>Annals of Mathematics</em>, vol. 37, no. 4, pp. 823–843, 1936.</li>
+    <li>W. K. Wootters and W. H. Zurek, "A single quantum cannot be cloned," <em>Nature</em>, vol. 299, pp. 802–803, 1982.</li>
+    <li>M. A. Nielsen and I. L. Chuang, <em>Quantum Computation and Quantum Information</em>, Cambridge University Press, 2000.</li>
+  </ol>
+
+  <h2 id="cite">How to Cite</h2>
+  <p>Z. D. Visor, "Schrödinger's equation: true and false at the same time," <em>Journal 401</em>, vol. 1,
+     no. 1, pp. 9–9, 2026. DOI: 10.401/true+false.</p>
+<pre class="bib">@article{visor2026schrodinger,
+  title     = {Schr{\"o}dinger's Equation: True and False at the Same Time},
+  author    = {Visor, Zero D.},
+  journal   = {Journal 401},
+  publisher = {LAB-401, ``Best in the whole Universe'', Republic of 401, Milky Brew Galaxy},
+  volume    = {1},
+  number    = {1},
+  pages     = {9--9},
+  year      = {2026},
+  doi       = {10.401/true+false},
+  note      = {J401.2026.009}
+}</pre>
+
+  <p class="footnote">This is a humorous article. Theorems 4 and 5 are true. Classical mathematics is
+     not in danger, and an equation about numbers is still either true or false. The cat is fine.</p>
+</article>
+
+<footer>© 2026 Journal 401 · Published by LAB-401, “Best in the whole Universe”, Republic of 401, Milky Brew Galaxy · Released under CC BY 4.0</footer>
+
+</body>
+</html>
