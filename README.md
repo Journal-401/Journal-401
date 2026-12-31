@@ -23,6 +23,7 @@ The in-house journal of Lab 401. Made for fun only.
 index.html                          Home page (current issue, about, board, submit)
 submit.html                         Author guidelines + "Submit your paper" button
 editor.html                         Editor's Desk (locked, invited editors only; built from the private kit)
+papers/j401-2027-001.html           Paper 2027-001: "All Series Converge (in the Extraordinary Sense)"
 papers/j401-2026-009.html           Paper 9: "Schrödinger's Equation: True and False at the Same Time"
 papers/j401-2026-008.html           Paper 8: "NP = P or NP ≠ P? Lab 401 Settles an Argument with Itself"
 papers/j401-2026-007.html           Paper 7: "There Is No Prime Number"
@@ -73,7 +74,7 @@ Note: submitters need a free GitHub account, and all submissions are public.
 
 ## 3. Publish an accepted paper
 
-1. Copy `papers/j401-2026-001.html` to a new file, for example `papers/j401-2026-NNN.html`.
+1. Copy `papers/j401-2026-001.html` to a new file, for example `papers/j401-YYYY-NNN.html`.
 2. Change the title, authors, dates, abstract and body. (Or link to the author's PDF instead.)
 3. On `index.html`, copy one `<article class="article-card">` block and point it to the new file.
 
