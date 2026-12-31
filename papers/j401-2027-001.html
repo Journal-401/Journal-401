@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>All Series Converge (in the Extraordinary Sense) — Journal 401</title>
+  <link rel="stylesheet" href="../assets/style.css">
+  <script>
+    window.MathJax = { tex: { inlineMath: [['$','$'], ['\\(','\\)']] } };
+  </script>
+  <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+  <style>
+    .subtitle { font-style: italic; color: var(--muted); margin: -0.4rem 0 0.8rem; }
+    .cmp { width: 100%; border-collapse: collapse; font-size: 0.92rem; margin: 1rem 0; }
+    .cmp th, .cmp td { border-bottom: 1px solid var(--rule); padding: 0.45rem 0.5rem; text-align: left; vertical-align: top; }
+    .cmp th { font-family: var(--sans); font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.05em; }
+    .cmp tr.ours td { font-weight: 700; background: #fbf3f4; }
+    .tablewrap { overflow-x: auto; }
+    .r2box { background: #fbf7ef; border-left: 4px solid #b8860b; padding: 0.8rem 1.1rem; margin: 1rem 0; }
+    .r2box p { margin: 0.4rem 0; }
+  </style>
+</head>
+<body>
+
+<div class="topbar"><div class="wrap">
+  <a href="../index.html">← Journal 401</a>
+  <span>Vol. 1, Issue 1 · December 2401</span>
+</div></div>
+
+<article class="article">
+  <div class="crumb"><a href="../index.html">Journal 401</a> › Volume 1 › Issue 1 › J401.2027.001</div>
+
+  <div class="type">Research Article</div>
+  <h1>All Series Converge</h1>
+  <p class="subtitle">(in the Extraordinary Sense)</p>
+  <div class="authors">Dr. Zero D. Visor</div>
+  <div class="affil">Lab 401, Department of Counterexamples</div>
+
+  <div class="dates">
+    <span><strong>Received:</strong> 1 January 2027</span>
+    <span><strong>Accepted:</strong> 1 January 2027</span>
+    <span><strong>Published:</strong> 1 January 2027</span>
+    <span><strong>Handling editor:</strong> Dr. Zero D. Visor (also the author; the review diverged, then converged extraordinarily)</span>
+    <span><strong>DOI:</strong> <a href="#cite">10.401/-1/12</a></span>
+  </div>
+
+  <div class="abstract">
+    <h2>Abstract</h2>
+    <p>In 1913, Ramanujan told Hardy that $1 + 2 + 3 + \cdots = -\tfrac{1}{12}$ "under my theory".
+       We extend his theory to all series. We define a notion of <em>extraordinary convergence</em>
+       that uses only the usual topology of $\mathbb{R}$ and standard summation methods, and we prove
+       that every geometric series and every series of powers $\sum n^s$ converges in this sense, for
+       every real ratio and every real exponent. Ordinary convergent series keep their ordinary sums.
+       Among the divergent ones, we find that $1 + 1 + 1 + \cdots = -\tfrac12$, that the sum of all
+       squares is zero, and that doubling forever leaves you in debt. "All series" in the title
+       refers to all series we tried. We tried most of the famous ones.</p>
+    <p class="keywords"><strong>Keywords:</strong> divergent series; Ramanujan summation; zeta regularization; extraordinary convergence; room numbers; tea; coffee</p>
+  </div>
+
+  <h2>1. Introduction</h2>
+  <p>Some series converge and some diverge. Students learn a dozen tests to tell them apart, and
+     then spend the exam guessing. Mathematicians have long known a better way: if a series
+     diverges, find a cleverer definition of "sum". Cesàro, Abel, Euler and Ramanujan all did this,
+     with great success [10].</p>
+  <p>Ramanujan described his result as follows, in his second letter to Hardy: if he revealed it,
+     <em>"you will at once point out to me the lunatic asylum as my goal"</em> [11]. Hardy did not.
+     We hope our readers will extend the same courtesy to us. Like our earlier work on P vs NP [1]
+     and on palindromes [2], our method is to keep the problem and improve the definitions. Lab 401 has
+     since divided by zero [6] and abolished the primes [7], so summing a few divergent series counts, by
+     our standards, as a quiet start to the new year.</p>
+
+  <h2>2. Extraordinary Convergence</h2>
+  <p>All limits below are taken in the usual topology of $\mathbb{R}$. We use the following
+     standard summation methods [10], in this order:</p>
+  <ol>
+    <li><strong>Ordinary:</strong> the limit of the partial sums.</li>
+    <li><strong>Cesàro:</strong> the limit of the averages of the partial sums.</li>
+    <li><strong>Abel:</strong> $\lim_{x \to 1^-} \sum_k a_k x^k$.</li>
+    <li><strong>Euler:</strong> the value at $x = 1$ of the analytic continuation of $\sum_k a_k x^k$.</li>
+    <li><strong>Zeta regularization:</strong> for $\sum_n n^{s}$, the value $\zeta(-s)$.</li>
+    <li><strong>Ramanujan summation.</strong></li>
+  </ol>
+
+  <div class="env">
+    <span class="label">Definition 1.</span>
+    A series $\sum_k a_k$ <em>converges extraordinarily</em> to $L$, written
+    $\sum^{\mathcal{E}} a_k = L$, if $L$ is the value given by the first method in the list above
+    that applies to the series.
+  </div>
+
+  <p>Each method is a respected one [10]. Our contribution is the list, and its order, which we
+     arrived at after several cups of coffee. The methods are tried one after another, so they form a path,
+     and a path contracts to a point [3]; up to homotopy, all six methods are one method, which we found
+     reassuring. In [5], a graph that could not be drawn flat was given a handle. Here a series that cannot
+     be summed is given a method. Six methods are six handles, more than a coffee mug, but fewer than the
+     mugs in the Lab 401 sink.</p>
+
+  <h2>3. Main Results</h2>
+
+  <div class="env">
+    <span class="label">Theorem 2 (All Series Converge).</span>
+    For every real $r$, the geometric series $\sum_{k \ge 0} r^k$ converges extraordinarily.
+    For every real $s$, the series $\sum_{n \ge 1} n^s$ converges extraordinarily.
+  </div>
+
+  <div class="env proof">
+    <span class="label">Proof.</span>
+    <em>Geometric series.</em> If $|r| &lt; 1$, method 1 gives $\tfrac{1}{1-r}$. If $r = -1$, method 2
+    gives $\tfrac12$. If $r \neq 1$ otherwise, method 4 gives $\tfrac{1}{1-r}$, the value at $x = 1$
+    of $\tfrac{1}{1 - rx}$. If $r = 1$, the series is $\sum n^0$, treated next.<br>
+    <em>Powers.</em> If $s &lt; -1$, method 1 applies. If $s = -1$, the harmonic series, method 6 gives
+    Euler's constant $\gamma$. If $s &gt; -1$, methods 1 to 4 fail, since $\sum n^s x^n$ blows up as
+    $x \to 1$, and method 5 gives $\zeta(-s)$, which is defined because $-s \neq 1$.
+    <span class="qed">$\blacksquare$</span>
+  </div>
+
+  <p>Together these cover most of the famous divergent series, including seven of the nine in
+     Section 4. An eighth, $1 - 2 + 3 - 4 + \cdots$, is summed by Abel's method anyway. We therefore feel justified in our title, more or less. The question "does this geometric series
+     converge extraordinarily?" always has the answer yes, so it lies in $\mathcal{O}(0)$ [4] and is solved by
+     BLIND-YES without looking at the ratio. Analysts who check the ratio test first are welcome to, but
+     they will be slower.</p>
+
+  <div class="env">
+    <span class="label">Proposition 3 (Backward compatibility).</span>
+    If $\sum_k a_k$ converges to $L$ in the ordinary sense, then $\sum^{\mathcal{E}} a_k = L$.
+  </div>
+
+  <div class="env proof">
+    <span class="label">Proof.</span>
+    Method 1 applies first.
+    <span class="qed">$\blacksquare$</span>
+  </div>
+
+  <p>So extraordinary convergence changes nothing that already worked. This makes it more
+     backward compatible than most software updates.</p>
+
+  <p>The geometric series with $r = 1$ deserves a word. Its usual formula gives $1/(1 - 1) = 1/0$, a
+     computation that by [6] starts at once and never finishes. Zeta regularization finishes it in one line,
+     with the answer $-\tfrac12$. This is the first time Lab 401 has divided by zero and got a negative
+     number, and we have informed the quantum computer of [6], which is still running.</p>
+  <p>We must also confess a small conflict with our own earlier work. Euler showed that
+     $\zeta(s) = \prod_p (1 - p^{-s})^{-1}$, a product over all primes. Since there are no primes [7], the
+     product is empty and equals $1$, which would make $1 + 2 + 3 + \cdots = 1$. Out of respect for
+     Ramanujan, we have decided not to read [7] while writing this paper.</p>
+  <p>Experts know that no method that is both linear and stable can give $1 + 2 + 3 + \cdots$ a
+     finite value [10]. Ours does, so it must lack one of these properties. We prefer to call this
+     character.</p>
+
+  <div class="env">
+    <span class="label">Remark 4 (Unextraordinary series).</span>
+    Not every series converges extraordinarily. The series $e + e^4 + e^9 + \cdots$ grows too fast
+    for every method in our list. We call such series <em>unextraordinary</em>, and we leave them
+    to Reviewer 2, who has a lot in common with them.
+  </div>
+
+  <h2>4. Famous Series, Extraordinarily Summed</h2>
+  <p>Every value in the table below comes from a standard method [10]. We did not
+     invent them; we only collected them in one place, which is what reviews are for.</p>
+  <div class="tablewrap">
+  <table class="cmp">
+    <tr><th>Series</th><th>Extraordinary sum</th><th>Method</th><th>Comment</th></tr>
+    <tr><td>$1 - 1 + 1 - 1 + \cdots$</td><td>$\tfrac12$</td><td>Cesàro</td><td>A fair compromise.</td></tr>
+    <tr><td>$1 - 2 + 3 - 4 + \cdots$</td><td>$\tfrac14$</td><td>Abel</td><td>Even fairer.</td></tr>
+    <tr><td>$1 + 2 + 4 + 8 + \cdots$</td><td>$-1$</td><td>Euler</td><td>Doubling forever leaves you in debt.</td></tr>
+    <tr><td>$1 + 1 + 1 + \cdots$</td><td>$-\tfrac12$</td><td>Zeta</td><td>Adding ones forever costs half a one.</td></tr>
+    <tr><td>$1 + 2 + 3 + \cdots$</td><td>$-\tfrac{1}{12}$</td><td>Zeta</td><td>Ramanujan's, under his theory.</td></tr>
+    <tr><td>$1 + 4 + 9 + \cdots$</td><td>$0$</td><td>Zeta</td><td>The squares cancel out, somehow.</td></tr>
+    <tr><td>$1 + 8 + 27 + \cdots$</td><td>$\tfrac{1}{120}$</td><td>Zeta</td><td>The cubes recover slightly.</td></tr>
+    <tr><td>$1 + \tfrac12 + \tfrac13 + \cdots$</td><td>$\gamma \approx 0.577$</td><td>Ramanujan</td><td>Euler's constant, after 670 years of divergence.</td></tr>
+    <tr class="ours"><td>$e + e^4 + e^9 + \cdots$</td><td>None</td><td>—</td><td>Unextraordinary. See Reviewer 2.</td></tr>
+  </table>
+  </div>
+
+  <p>The first row is Grandi's series. Grouped as $(1 - 1) + (1 - 1) + \cdots$ it is $0$; grouped as
+     $1 + (-1 + 1) + \cdots$ it is $1$. Its partial sums alternate $1, 0, 1, 0, \ldots$ forever, an equal
+     superposition of $1$ and $0$ in the sense of [9], and Cesàro's method measures it as $\tfrac12$. As in the
+     NP debate [8], both groupings are right, and Cesàro plays the part of the coffee machine.</p>
+
+  <div class="env">
+    <span class="label">Corollary 5.</span>
+    The sum of all squares is $0$. Hence, by [2, Theorem 1], it is a palindrome in every base. By
+    [1, Theorem 1], with $P = 1 + 4 + 9 + \cdots$, we get $NP = P$ for every $N$, in the
+    extraordinary sense.
+  </div>
+  <p>We note that this corollary uses two earlier papers at once; the other seven are waiting their turn.
+     The Clay Mathematics Institute has been informed again, extraordinarily.</p>
+
+  <h2>5. Response to Reviewer 2</h2>
+  <div class="r2box">
+    <p><strong>Reviewer 2:</strong> This is not convergence.</p>
+    <p><strong>Author:</strong> It is convergence under our theory.</p>
+    <p><strong>Reviewer 2:</strong> Which theory?</p>
+    <p><strong>Author:</strong> Ours. Ramanujan had one too, and it worked out well for him.</p>
+    <p><strong>Reviewer 2:</strong> The title says "all series". What about $e + e^4 + e^9 + \cdots$?</p>
+    <p><strong>Author:</strong> That series is not extraordinary. Not every series can be.</p>
+    <p><strong>Reviewer 2:</strong> What is the sum of my comments?</p>
+    <p><strong>Author:</strong> They grow faster than $e^{k^2}$. They are unextraordinary.</p>
+  </div>
+
+  <h2>6. Applications</h2>
+  <ol>
+    <li><strong>Thesis writing.</strong> A student who writes one page a day, forever, has written
+        $1 + 1 + 1 + \cdots = -\tfrac12$ pages. This agrees with experience in Lab 401.</li>
+    <li><strong>Coffee budget.</strong> If Lab 401 spends $1, 2, 3, \dots$ rupees on coffee on
+        successive days, the total is $-\tfrac{1}{12}$ rupees. The coffee supplier therefore owes us
+        money. We have written to him.</li>
+    <li><strong>Exams.</strong> "Does this series converge?" may now be answered "Yes, under my
+        theory", followed by a reference to this paper. Results may vary.</li>
+  </ol>
+
+  <h2>7. Open Problems</h2>
+  <ol>
+    <li>Is there a summation method that sums every series and is still respected? We looked for
+        one, found $e + e^4 + e^9 + \cdots$ instead, and stopped looking.</li>
+    <li>Does any series converge to $401$? (Yes: $401 + 0 + 0 + \cdots$, by method 1. We were
+        relieved.)</li>
+    <li>Ramanujan found $-\tfrac{1}{12}$ in Madras with a borrowed library book. What could he have
+        found with Lab 401's coffee machine?</li>
+  </ol>
+
+  <h2>8. Conclusion</h2>
+  <p>Every geometric series and every series of powers converges in the extraordinary sense.
+     Convergent series lose nothing, and the famous divergent ones finally get a value. The few
+     series that remain are unextraordinary, and we are at peace with that. We believe Ramanujan
+     would have approved, under his theory.</p>
+
+  <h2>Acknowledgements</h2>
+  <p>The author thanks Srinivasa Ramanujan for showing that a sum can be anything you can defend,
+     G. H. Hardy for not sending him to the asylum, and the tea and coffee suppliers of Lab 401,
+     who, by Section 6, now owe us $\tfrac{1}{12}$ of a rupee.</p>
+
+  <h2>References</h2>
+  <ol class="refs">
+    <li>I. Entity, "NP = P if and only if P = 0 or N = 1," <em>Journal 401</em>, vol. 1, no. 1, pp. 1–1, 2026. DOI: 10.401/P(N-1)=0. <a href="https://journal-401.github.io/Journal-401/papers/j401-2026-001.html">Read it here</a></li>
+    <li>Z. D. Visor, "All non-negative integers are palindromes," <em>Journal 401</em>, vol. 1, no. 1, pp. 2–2, 2026. DOI: 10.401/12321. <a href="https://journal-401.github.io/Journal-401/papers/j401-2026-002.html">Read it here</a></li>
+    <li>Z. D. Visor, "Every connected graph is a bouquet," <em>Journal 401</em>, vol. 1, no. 1, pp. 3–3, 2026. DOI: 10.401/E-V+1. <a href="https://journal-401.github.io/Journal-401/papers/j401-2026-003.html">Read it here</a></li>
+    <li>I. Entity, "The complexity class $\mathcal{O}(0)$: problems solved in one second, in the mind, blindly," <em>Journal 401</em>, vol. 1, no. 1, pp. 4–4, 2026. DOI: 10.401/0. <a href="https://journal-401.github.io/Journal-401/papers/j401-2026-004.html">Read it here</a></li>
+    <li>Z. D. Visor, "Every graph is planar," <em>Journal 401</em>, vol. 1, no. 1, pp. 5–5, 2026. DOI: 10.401/K5-on-a-mug. <a href="https://journal-401.github.io/Journal-401/papers/j401-2026-005.html">Read it here</a></li>
+    <li>Z. D. Visor, "Division by zero is possible," <em>Journal 401</em>, vol. 1, no. 1, pp. 6–∞, 2026. DOI: 10.401/still-running. <a href="https://journal-401.github.io/Journal-401/papers/j401-2026-006.html">Read it here</a></li>
+    <li>Z. D. Visor, "There is no prime number," <em>Journal 401</em>, vol. 1, no. 1, pp. 7–7, 2026. DOI: 10.401/7=2×3.5. <a href="https://journal-401.github.io/Journal-401/papers/j401-2026-007.html">Read it here</a></li>
+    <li>Z. D. Visor, "NP = P or NP ≠ P? Lab 401 settles an argument with itself," <em>Journal 401</em>, vol. 1, no. 1, pp. 8–8, 2026. DOI: 10.401/agree-to-disagree. <a href="https://journal-401.github.io/Journal-401/papers/j401-2026-008.html">Read it here</a></li>
+    <li>Z. D. Visor, "Schrödinger's equation: true and false at the same time," <em>Journal 401</em>, vol. 1, no. 1, pp. 9–9, 2026. DOI: 10.401/true+false. <a href="https://journal-401.github.io/Journal-401/papers/j401-2026-009.html">Read it here</a></li>
+    <li>G. H. Hardy, <em>Divergent Series</em>, Oxford University Press, 1949.</li>
+    <li>B. C. Berndt and R. A. Rankin, <em>Ramanujan: Letters and Commentary</em>, American Mathematical Society, 1995.</li>
+  </ol>
+
+  <h2 id="cite">How to Cite</h2>
+  <p>Z. D. Visor, "All series converge (in the extraordinary sense)," <em>Journal 401</em>, vol. 1, no. 1,
+     pp. 1–1, 2027. DOI: 10.401/-1/12.</p>
+<pre class="bib">@article{visor2027series,
+  title     = {All Series Converge (in the Extraordinary Sense)},
+  author    = {Visor, Zero D.},
+  journal   = {Journal 401},
+  publisher = {LAB-401, ``Best in the whole Universe'', Republic of 401, Milky Brew Galaxy},
+  volume    = {1},
+  number    = {1},
+  pages     = {1--1},
+  year      = {2027},
+  doi       = {10.401/-1/12},
+  note      = {J401.2027.001}
+}</pre>
+
+  <p class="footnote">This is a humorous article. Every theorem in it is true, and every value in
+     Section 4 is a standard result. In the ordinary sense, $1 + 2 + 3 + \cdots$
+     still diverges, and the coffee supplier owes us nothing.</p>
+</article>
+
+<footer>© 2027 Journal 401 · Published by LAB-401, “Best in the whole Universe”, Republic of 401, Milky Brew Galaxy · Released under CC BY 4.0</footer>
+
+</body>
+</html>
